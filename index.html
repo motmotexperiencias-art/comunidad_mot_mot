@@ -2,1004 +2,474 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-
-<title>Mot Mot Experiencias</title>
-
-<script src="https://cdn.tailwindcss.com"></script>
-<script src="https://unpkg.com/lucide@latest"></script>
-
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101820">
+<title>Mot Mot Experiencias | Caminatas y experiencias desde Barichara</title>
+<meta name="description" content="Caminatas guiadas, talleres artesanales, gastronomía y aventura en el Cañón del Chicamocha. Salidas desde Barichara, con guías locales.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="Mot Mot Experiencias | Descubre Santander caminando">
+<meta property="og:description" content="Caminatas guiadas desde Barichara: Camino Real a Guane, Villanueva, Cañón del Chicamocha y más.">
+<meta property="og:image" content="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/hero.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/cropped-logo-foto-de-perfil-instagram-1.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/hero.png">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Manrope:wght@600;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TravelAgency","name":"Mot Mot Experiencias","image":"https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/hero.png","email":"caminatas@motmotexperiencias.com","telephone":"+573132501446","areaServed":"Santander, Colombia","address":{"@type":"PostalAddress","addressLocality":"Barichara","addressRegion":"Santander","addressCountry":"CO"}}</script>
 <style>
+:root{--o:#E65127;--ob:#D2441C;--o2:#FF7952;--t:#80C4C8;--td:#256F76;--tl:#DDEFF0;--d:#101820;--cr:#F4F1EA;--mu:#5d6a72;--ln:#E5E1D8;--hx:76%;--hero:url(https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/hero.png)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--cr);color:var(--d);line-height:1.6}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,h4{font-family:Manrope,sans-serif}
+:focus-visible{outline:3px solid var(--t);outline-offset:2px}
+.w{max-width:1100px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:11px;border:0;background:var(--ob);color:#fff;font-weight:700;font-size:.9rem;text-align:center}
+.btn:hover{background:#B93A16}
+.btn.dk{background:var(--d)}
+.btn.dk:hover{background:var(--ob)}
+.btn.ol{background:transparent;border:1px solid rgba(255,255,255,.7)}
+.btn.ol:hover{background:rgba(255,255,255,.14)}
+.btn.gh{background:rgba(255,255,255,.14)}
+.lk{background:none;border:0;color:var(--td);text-decoration:underline;font-size:inherit;padding:0}
 
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&display=swap');
-
-:root{
-    --naranja:#E65127;
-    --turquesa:#80C4C8;
-    --oscuro:#0d1117;
-    --blanco:#ffffff;
+/* Inicio */
+.hero{position:relative;min-height:min(760px,100vh);min-height:min(760px,100svh);display:flex;align-items:flex-end;color:#fff;background-color:var(--d);background-image:linear-gradient(90deg,rgba(5,12,17,.82),rgba(5,12,17,.1)),linear-gradient(0deg,rgba(5,12,17,.85),transparent 70%),var(--hero);background-position:0 0,0 0,var(--hx) 35%;background-size:cover}
+.tb{position:absolute;top:0;left:0;right:0;z-index:5;padding:16px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.br{display:flex;align-items:center;gap:12px;font-size:.78rem;font-weight:700;letter-spacing:1px}
+.br img{height:56px;width:auto;object-fit:contain}
+.tb nav{display:flex;gap:24px;font-size:.85rem;font-weight:700}
+.tb nav a:hover{color:var(--o2)}
+.hc{position:relative;padding:110px 7% 90px;max-width:860px}
+.hc small{color:var(--t);font-weight:700;font-size:.85rem}
+.hero h1{font-size:clamp(2.3rem,7vw,5rem);line-height:1.04;letter-spacing:-2px;font-weight:800;margin:14px 0}
+.hero h1 em{color:var(--o2);font-style:normal}
+.hero p{max-width:590px;color:#E3E9E9;font-size:1.05rem}
+.hb{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.tr{background:var(--d);color:#fff;padding:18px 5%;display:flex;justify-content:center;flex-wrap:wrap;gap:10px 38px;font-size:.84rem;font-weight:600}
+.tr span::before{content:"✓ ";color:var(--t)}
+@media(max-width:700px){
+.hero{display:block;min-height:0;background-image:none}
+.hero::before{content:"";display:block;height:min(46vh,400px);height:min(46svh,400px);background-image:linear-gradient(0deg,#101820 0%,transparent 40%),var(--hero);background-position:0 0,var(--hx) 30%;background-size:cover}
+.hc{padding:0 20px 44px;margin-top:-36px}
+.hero p{font-size:.98rem}
+.br span{display:none}
+.tb nav a:not(:first-child){display:none}
 }
 
-*{
-    box-sizing:border-box;
-}
-
-html,body{
-    margin:0;
-    padding:0;
-    width:100%;
-    overflow-x:hidden;
-    font-family:'Montserrat',sans-serif;
-    background:#000;
-}
-
-/* =========================
-   HERO
-========================= */
-
-.hero{
-    position:relative;
-    width:100%;
-    height:100dvh;
-    min-height:100svh;
-    overflow:hidden;
-    display:flex;
-    align-items:flex-end;
-    color:white;
-}
-
-/* FOTO */
-
-.hero-bg{
-    position:absolute;
-    inset:0;
-    background-image:url('https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/hero.png');
-    background-size:cover;
-    background-position:78% center;
-    transform:scale(1.02);
-}
-
-/* OSCURECER */
-
-.hero-overlay{
-    position:absolute;
-    inset:0;
-    background:
-    linear-gradient(
-        to top,
-        rgba(0,0,0,0.96) 0%,
-        rgba(0,0,0,0.74) 24%,
-        rgba(0,0,0,0.22) 56%,
-        rgba(0,0,0,0.04) 100%
-    );
-}
-
-/* =========================
-   TOPBAR
-========================= */
-
-.topbar{
-    position:absolute;
-    top:18px;
-    left:18px;
-    right:18px;
-    z-index:80;
-
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-}
-
-.logo-top img{
-    width:58px;
-    height:58px;
-    object-fit:contain;
-}
-
-/* LOGIN */
-
-.login-btn{
-    background:rgba(255,255,255,0.10);
-    backdrop-filter:blur(12px);
-    border:1px solid rgba(255,255,255,0.10);
-
-    color:white;
-    text-decoration:none;
-
-    padding:11px 18px;
-    border-radius:16px;
-
-    font-size:0.78rem;
-    font-weight:700;
-
-    transition:0.25s;
-}
-
-.login-btn:hover{
-    background:rgba(255,255,255,0.18);
-}
-
-/* =========================
-   CONTENIDO
-========================= */
-
-.hero-content{
-    position:relative;
-    z-index:10;
-
-    width:100%;
-    max-width:1200px;
-
-    padding:
-    0
-    24px
-    calc(env(safe-area-inset-bottom,0px) + 165px)
-    24px;
-}
-
-/* FIRMA */
-
-.mot-signature{
-    display:inline-block;
-
-    font-size:0.78rem;
-    font-weight:800;
-    letter-spacing:2px;
-    text-transform:uppercase;
-
-    color:white;
-
-    border-left:2px solid var(--naranja);
-
-    padding-left:12px;
-    margin-bottom:18px;
-}
-
-/* TITULO */
-
-.hero h1{
-    margin:0;
-
-    font-size:4.7rem;
-    line-height:0.92;
-
-    font-weight:900;
-    letter-spacing:-2px;
-    text-transform:uppercase;
-
-    max-width:700px;
-}
-
-.hero h1 span{
-    color:var(--naranja);
-}
-
-/* TEXTO */
-
-.hero p{
-    margin-top:22px;
-
-    max-width:560px;
-
-    font-size:1.05rem;
-    line-height:1.6;
-
-    color:rgba(255,255,255,0.88);
-}
-
-/* =========================
-   MENU APP
-========================= */
-
-.bottom-app-nav{
-    position:absolute;
-
-    left:0;
-    right:0;
-    bottom:0;
-
-    width:100%;
-
-    padding:
-    0
-    14px
-    calc(env(safe-area-inset-bottom,0px) + 14px)
-    14px;
-
-    z-index:100;
-}
-
-.bottom-nav-container{
-
-    width:100%;
-    max-width:720px;
-
-    margin:0 auto;
-
-    display:grid;
-    grid-template-columns:repeat(3,minmax(0,1fr));
-
-    background:rgba(12,14,18,0.80);
-
-    backdrop-filter:blur(22px);
-
-    border:1px solid rgba(255,255,255,0.08);
-
-    border-radius:26px;
-
-    overflow:hidden;
-
-    box-shadow:
-    0 15px 40px rgba(0,0,0,0.45);
-}
-
-.bottom-item{
-    position:relative;
-
-    min-width:0;
-
-    display:flex;
-    flex-direction:column;
-    align-items:center;
-    justify-content:center;
-
-    text-align:center;
-
-    padding:16px 8px 15px;
-
-    cursor:pointer;
-
-    transition:0.25s;
-}
-
-.bottom-item:hover{
-    background:rgba(255,255,255,0.05);
-}
-
-.bottom-item:not(:last-child)::after{
-    content:'';
-
-    position:absolute;
-
-    right:0;
-    top:20%;
-
-    width:1px;
-    height:60%;
-
-    background:rgba(255,255,255,0.08);
-}
-
-/* ICONOS */
-
-.bottom-icon{
-
-    width:42px;
-    height:42px;
-
-    margin-bottom:8px;
-
-    border-radius:14px;
-
-    display:flex;
-    align-items:center;
-    justify-content:center;
-
-    background:rgba(255,255,255,0.05);
-
-    color:white;
-}
-
-.bottom-title{
-    font-size:0.86rem;
-    font-weight:800;
-    color:white;
-
-    white-space:nowrap;
-}
-
-.bottom-sub{
-    margin-top:3px;
-
-    font-size:0.68rem;
-
-    color:rgba(255,255,255,0.58);
-
-    white-space:nowrap;
-}
-
-/* =========================
-   FOOTER
-========================= */
-
-.footer{
-    background:#0b0f14;
-    color:white;
-    padding:70px 24px 40px;
-    border-top:1px solid rgba(255,255,255,0.06);
-}
-
-.footer-container{
-    max-width:1200px;
-    margin:0 auto;
-}
-
-.footer-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-    gap:35px;
-}
-
-.footer h3{
-    font-size:0.9rem;
-    text-transform:uppercase;
-    letter-spacing:1px;
-    margin-bottom:18px;
-    color:var(--turquesa);
-}
-
-.footer p,
-.footer a{
-    font-size:0.92rem;
-    line-height:1.7;
-    color:rgba(255,255,255,0.72);
-    text-decoration:none;
-}
-
-.footer a:hover{
-    color:white;
-}
-
-.footer-bottom{
-    margin-top:40px;
-    padding-top:25px;
-    border-top:1px solid rgba(255,255,255,0.06);
-    text-align:center;
-    font-size:0.8rem;
-    color:rgba(255,255,255,0.45);
-}
-
-/* =========================
-   COOKIES (CORREGIDO PARA QUE SEA FLOTANTE Y BONITO)
-========================= */
-
-.cookies{
-    position:fixed;
-    bottom: 24px; /* Flota abajo */
-    left: 0;
-    right: 0;
-    z-index:9999;
-    
-    display:flex;
-    justify-content:center;
-    padding: 0 20px;
-    
-    pointer-events: none; /* Permite dar click al resto de la app si lo ignoran */
-}
-
-.cookies-box{
-    width:100%;
-    max-width:760px;
-    background:#121820;
-    border:1px solid rgba(255,255,255,0.08);
-    border-radius:28px;
-    padding:26px;
-    color:white;
-    box-shadow:0 20px 50px rgba(0,0,0,0.45);
-    
-    pointer-events: auto; /* Reactiva el click solo en la cajita */
-    
-    /* Animación de entrada */
-    transform: translateY(150%);
-    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.cookies-box.show {
-    transform: translateY(0);
-}
-
-.cookies-box h2{
-    margin-top:0;
-    font-size:1.2rem;
-    font-weight:900;
-}
-
-.cookies-box p{
-    color:rgba(255,255,255,0.74);
-    line-height:1.7;
-    font-size:0.92rem;
-}
-
-.cookies-actions{
-    display:flex;
-    gap:12px;
-    flex-wrap:wrap;
-    margin-top:20px;
-}
-
-.btn-cookie{
-    border:none;
-    cursor:pointer;
-    padding:13px 20px;
-    border-radius:16px;
-    font-weight:800;
-    font-size:0.82rem;
-    transition:0.25s;
-}
-
-.btn-accept{
-    background:var(--naranja);
-    color:white;
-}
-
-.btn-ghost{
-    background:rgba(255,255,255,0.06);
-    color:white;
-}
-
-.btn-ghost:hover {
-    background:rgba(255,255,255,0.12);
-}
-
-/* =========================
-   MODAL COMUNIDAD (CORREGIDO CON ANIMACIÓN SUAVE)
-========================= */
-
-.modal{
-    position:fixed;
-    inset:0;
-    z-index:999;
-    
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    
-    background:rgba(0,0,0,0.72);
-    backdrop-filter:blur(8px);
-    padding:20px;
-    
-    /* Animación */
-    opacity: 0;
-    visibility: hidden;
-    transition: all 0.3s ease;
-}
-
-.modal.active {
-    opacity: 1;
-    visibility: visible;
-}
-
-.modal-content{
-    width:100%;
-    max-width:720px;
-    background:#121820;
-    border-radius:28px;
-    padding:34px;
-    color:white;
-    position:relative;
-    border:1px solid rgba(255,255,255,0.08);
-    
-    /* Animación del cuadro */
-    transform: translateY(20px);
-    transition: transform 0.3s ease;
-}
-
-.modal.active .modal-content {
-    transform: translateY(0);
-}
-
-.close-modal{
-    position:absolute;
-    right:18px;
-    top:18px;
-    cursor:pointer;
-    opacity:0.7;
-    transition: 0.2s;
-}
-
-.close-modal:hover {
-    opacity: 1;
-}
-
-.modal-content h2{
-    margin-top:0;
-    font-size:2rem;
-    font-weight:900;
-}
-
-.modal-content p{
-    line-height:1.8;
-    color:rgba(255,255,255,0.78);
-}
-
-.modal-btn{
-    display:inline-block;
-    margin-top:24px;
-    background:var(--naranja);
-    color:white;
-    text-decoration:none;
-    padding:14px 22px;
-    border-radius:16px;
-    font-weight:800;
-    transition: 0.2s;
-}
-
-.modal-btn:hover {
-    background: #d44720;
-}
-
-/* =========================
-   RESPONSIVE
-========================= */
-
-@media (max-width:768px){
-
-    .hero-bg{
-        background-position:76% center;
-    }
-
-    .hero-content{
-        padding:
-        0
-        18px
-        calc(env(safe-area-inset-bottom,0px) + 132px)
-        18px;
-    }
-
-    .hero h1{
-        font-size:2.7rem;
-        line-height:0.93;
-        max-width:290px;
-    }
-
-    .hero p{
-        max-width:290px;
-        font-size:0.90rem;
-        line-height:1.5;
-        margin-top:16px;
-    }
-
-    .mot-signature{
-        font-size:0.66rem;
-        letter-spacing:1.5px;
-    }
-
-    .logo-top img{
-        width:44px;
-        height:44px;
-    }
-
-    .login-btn{
-        padding:9px 14px;
-        border-radius:14px;
-        font-size:0.72rem;
-    }
-
-    .bottom-app-nav{
-        padding:
-        0
-        10px
-        calc(env(safe-area-inset-bottom,0px) + 10px)
-        10px;
-    }
-
-    .bottom-nav-container{
-        border-radius:22px;
-    }
-
-    .bottom-item{
-        padding:13px 4px 12px;
-    }
-
-    .bottom-icon{
-        width:34px;
-        height:34px;
-        border-radius:11px;
-        margin-bottom:6px;
-    }
-
-    .bottom-title{
-        font-size:0.68rem;
-    }
-
-    .bottom-sub{
-        font-size:0.58rem;
-    }
-
-    .modal-content{
-        padding:28px 22px;
-    }
-
-    .modal-content h2{
-        font-size:1.5rem;
-    }
-
-    /* Corrección Cookies en celular para que no tapen el menú inferior */
-    .cookies {
-        bottom: 110px; 
-        padding: 0 14px;
-    }
-    .cookies-box {
-        padding: 20px;
-        border-radius: 22px;
-    }
-    .cookies-box h2 {
-        font-size: 1.1rem;
-    }
-    .cookies-box p {
-        font-size: 0.85rem;
-    }
-}
-
-/* CELULARES PEQUEÑOS */
-
-@media (max-width:380px){
-
-    .hero h1{
-        font-size:2.25rem;
-    }
-
-    .bottom-title{
-        font-size:0.60rem;
-    }
-
-    .bottom-sub{
-        display:none;
-    }
-
-    .bottom-item{
-        padding:12px 2px;
-    }
-
-}
-
+/* Catálogo */
+.cat{padding:72px 0}
+.sh{font-size:clamp(1.9rem,4vw,2.9rem);line-height:1.15;letter-spacing:-1px;font-weight:800}
+.sd{color:var(--mu);max-width:700px;margin-top:10px}
+.fl{display:flex;flex-wrap:wrap;gap:9px;margin:28px 0}
+.fl button{min-height:44px;padding:0 17px;border-radius:30px;border:1px solid #D7D4CB;background:#FFFEFA;font-size:.82rem;font-weight:700;color:#47545D}
+.fl button.on,.fl button:hover{background:var(--d);border-color:var(--d);color:#fff}
+@media(max-width:650px){.fl{flex-wrap:nowrap;overflow-x:auto;margin-right:-20px;padding-right:20px;scrollbar-width:none}.fl::-webkit-scrollbar{display:none}.fl button{flex:none}}
+#grid{display:grid;gap:22px;grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:950px){#grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){#grid{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--ln);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.cim{position:relative;height:230px;width:100%;border:0;padding:0;overflow:hidden;background:#d8d6cf;display:block}
+.cim img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.card:hover .cim img{transform:scale(1.05)}
+.tag{position:absolute;top:12px;left:12px;background:rgba(16,24,32,.9);color:#fff;padding:6px 11px;border-radius:7px;font-size:.72rem;font-weight:700}
+.cb{padding:20px;display:flex;flex-direction:column;flex:1}
+.loc{color:var(--td);font-size:.78rem;font-weight:700}
+.cb h3{font-size:1.2rem;line-height:1.25;margin:6px 0 8px}
+.cb p{font-size:.88rem;color:var(--mu);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:14px}
+.mt{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.mt span{background:#EEF3F3;border-radius:6px;padding:6px 9px;font-size:.74rem;font-weight:700;color:#3f5358}
+.pr{margin-top:auto;border-top:1px solid #EAE7E0;padding-top:14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.pr small{display:block;font-size:.72rem;color:var(--mu);font-weight:600}
+.pr b{font-family:Manrope,sans-serif;font-size:1.4rem;letter-spacing:-.5px}
+
+/* Nosotros, reserva, comunidad, pie */
+.st{background:var(--d);color:#fff;padding:72px 0}
+.sg{display:grid;gap:40px;align-items:center}
+@media(min-width:850px){.sg{grid-template-columns:1fr 1fr}}
+.st p{color:#B9C5C7;margin-top:14px}
+.st img{width:100%;height:380px;object-fit:cover;border-radius:16px;display:block}
+@media(max-width:650px){.st img{height:260px}}
+.pt{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+.pt div{border-left:3px solid var(--t);padding-left:12px;font-size:.8rem;color:#AAB7BA}
+.pt b{display:block;font-size:.95rem;color:#fff}
+.bk{padding:72px 0;background:#FFFEFA}
+.sp{display:grid;gap:18px;margin-top:28px}
+@media(min-width:800px){.sp{grid-template-columns:repeat(3,1fr)}}
+.sp div{border:1px solid var(--ln);border-radius:14px;padding:22px}
+.sp i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--tl);color:var(--td);font:800 1rem Manrope,sans-serif;margin-bottom:10px}
+.sp h3{margin-bottom:6px}
+.sp p{color:var(--mu);font-size:.9rem}
+.cm{background:var(--tl);padding:60px 0}
+.cm .w{display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:center}
+.cm p{color:#3b5558;max-width:660px;margin-top:8px}
+footer{background:#0B1218;color:#fff;padding:56px 0 24px}
+.fg{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+footer h4{color:var(--t);font-size:.9rem;margin-bottom:8px}
+footer p,footer a,footer button{display:block;background:none;border:0;text-align:left;padding:3px 0;font-size:.85rem;color:#B9C4C6}
+footer a:hover,footer button:hover{color:#fff}
+.fb{margin-top:32px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:.75rem;color:#839096}
+
+/* Página de cada experiencia */
+#det{position:fixed;inset:0;z-index:100;background:var(--cr);overflow-y:auto;display:none}
+#det.on{display:block}
+.dt{position:sticky;top:0;z-index:7;display:flex;align-items:center;gap:12px;padding:10px 5%;background:rgba(244,241,234,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+.dt .btn{min-height:42px;flex:none;padding:0 16px}
+.dt span{flex:1;font:800 .95rem Manrope,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dh{position:relative;height:min(54vh,470px);background:#000}
+.dh>img{width:100%;height:100%;object-fit:cover;display:block}
+.dh div{position:absolute;left:0;right:0;bottom:0;padding:70px 5% 26px;background:linear-gradient(0deg,rgba(5,12,17,.92),transparent);color:#fff}
+.dh p{font-size:.85rem;font-weight:700;color:var(--t)}
+.dh h1{font-size:clamp(1.8rem,5vw,3.1rem);line-height:1.1;letter-spacing:-1px;max-width:820px}
+.fx{display:grid;grid-template-columns:repeat(2,1fr);background:#fff;border-bottom:1px solid var(--ln)}
+@media(min-width:760px){.fx{grid-template-columns:repeat(4,1fr)}}
+.fx div{padding:16px 20px;border-right:1px solid var(--ln)}
+.fx small{display:block;font-size:.72rem;color:var(--td);font-weight:700}
+.fx b{font-size:.95rem}
+.dl{display:grid;gap:40px;padding-top:34px;padding-bottom:50px}
+@media(min-width:960px){.dl{grid-template-columns:minmax(0,1fr) 330px}}
+.ds h2{font-size:1.5rem;margin:38px 0 8px;letter-spacing:-.5px}
+.ds h2:first-child{margin-top:0}
+.ds p{max-width:68ch}
+.ds h4{font-size:.95rem;margin-bottom:6px}
+.nt2{margin-top:12px;color:var(--mu);font-size:.9rem}
+.gl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}
+@media(max-width:640px){.gl{grid-template-columns:repeat(2,1fr)}}
+.gl button{position:relative;height:104px;border:0;padding:0;border-radius:10px;overflow:hidden;background:#d8d6cf}
+.gl button:first-child{grid-column:1/-1;height:min(52vw,330px)}
+.gl img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.gl button:hover img{transform:scale(1.05)}
+.mo{position:absolute;inset:0;display:grid;place-items:center;background:rgba(5,12,17,.62);color:#fff;font:800 1.2rem Manrope,sans-serif}
+.it{list-style:none;border-left:2px solid var(--t);margin:20px 0 0 7px}
+.it li{position:relative;padding:0 0 26px 26px}
+.it li::before{content:"";position:absolute;left:-9px;top:5px;width:16px;height:16px;border-radius:50%;background:var(--cr);border:3px solid var(--o)}
+.it h4{font-size:1.05rem;margin-bottom:2px}
+.it p{color:var(--mu);font-size:.93rem}
+.ic{display:grid;gap:22px}
+@media(min-width:640px){.ic{grid-template-columns:1fr 1fr}}
+.ds ul{list-style:none;font-size:.92rem}
+.ds ul li{position:relative;padding:3px 0 3px 24px}
+.y li::before,.bl li::before{content:"✓";position:absolute;left:0;color:var(--td);font-weight:800}
+.n li::before{content:"✕";position:absolute;left:0;color:var(--o);font-weight:800}
+.rv{background:#fff;border:1px solid var(--ln);border-top:4px solid var(--t);border-radius:16px;padding:22px;align-self:start}
+@media(min-width:960px){.rv{position:sticky;top:76px}}
+.rv small{display:block;font-size:.75rem;color:var(--mu);font-weight:700}
+.rv b{display:block;font-family:Manrope,sans-serif;font-size:1.7rem;letter-spacing:-.5px;margin-bottom:14px}
+.rv .btn{width:100%}
+.rv .nt{font-size:.78rem;color:var(--mu);margin-top:12px}
+@media(max-width:959px){.rv{position:fixed;left:0;right:0;bottom:0;z-index:6;border-radius:16px 16px 0 0;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;justify-content:space-between;gap:14px}.rv b{font-size:1.25rem;margin:0}.rv .btn{width:auto;flex:none}.rv .nt{display:none}}
+.fin{background:var(--d);color:#fff;text-align:center;padding:56px 20px}
+.fin h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:8px}
+.fin p{color:#B9C5C8;max-width:560px;margin:0 auto 22px}
+@media(max-width:959px){.fin{padding-bottom:130px}}
+
+/* Visor de fotos, políticas y cookies */
+#lb{position:fixed;inset:0;z-index:200;background:rgba(0,0,0,.96);display:none;align-items:center;justify-content:center}
+#lb.on{display:flex}
+#lbi{max-width:100%;max-height:80vh;object-fit:contain}
+#lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#000;font-size:1.5rem;line-height:1}
+#lbp{left:12px;top:50%;transform:translateY(-50%)}
+#lbn{right:12px;top:50%;transform:translateY(-50%)}
+#lbx{top:14px;right:14px}
+#lbc{position:absolute;bottom:18px;left:0;right:0;padding:0 70px;text-align:center;color:#fff;font-size:.85rem}
+#lgm{position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.8);display:none;align-items:center;justify-content:center;padding:16px}
+#lgm.on{display:flex}
+#lgm>div{background:#fff;border-radius:16px;padding:26px;max-width:600px;width:100%;max-height:88vh;overflow:auto}
+#lgm h3{font-size:1.4rem;margin-bottom:12px}
+#lgm p,#lgm li{font-size:.92rem;margin-bottom:10px;color:#3d4a50}
+#lgm ul{padding-left:20px;margin-bottom:10px}
+#lgm .btn{margin-top:10px}
+#ckb{position:fixed;left:12px;right:12px;bottom:12px;z-index:150;max-width:560px;margin:0 auto;background:#16242a;color:#fff;border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px;transform:translateY(160%);transition:transform .4s;visibility:hidden}
+#ckb.show{transform:none;visibility:visible}
+#ckb h2{font-size:1rem}
+#ckb p{font-size:.82rem;color:#c9d3d5;margin:6px 0 12px}
+#ckb .lk{color:var(--t)}
+.ckr{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.ckr .btn{min-height:44px;padding:0 16px;font-size:.82rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-8WBQQMD2C"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-8WBQQMD2C');
-</script>
-
 </head>
-
 <body>
 
-<div class="cookies" id="cookiesContainer">
-    <div class="cookies-box" id="cookiesBox">
-
-        <h2>🍪 Política de Cookies y Privacidad</h2>
-
-        <p>
-            En Mot Mot Experiencias utilizamos cookies para mejorar la experiencia,
-            personalizar contenido, analizar navegación y conectar viajeros,
-            anfitriones y guías dentro de nuestra comunidad de caminantes.
-            Al continuar aceptas nuestra política de tratamiento de datos (Ley 1581),
-            sostenibilidad y términos de uso.
-        </p>
-
-        <div class="cookies-actions">
-            <button class="btn-cookie btn-accept" onclick="aceptarCookies()">
-                Aceptar y continuar
-            </button>
-            <button class="btn-cookie btn-ghost" onclick="cerrarCookiesTemporal()">
-                Cerrar
-            </button>
-        </div>
-
-    </div>
-</div>
-
-<header class="hero">
-
-    <div class="hero-bg"></div>
-
-    <div class="hero-overlay"></div>
-
-    <div class="topbar">
-
-        <div class="logo-top">
-            <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/cropped-logo-foto-de-perfil-instagram-1.png">
-        </div>
-
-        <a href="https://www.motmotexperiencias.com/registro.html"
-        class="login-btn">
-            Ingresar
-        </a>
-
-    </div>
-
-    <div class="hero-content">
-
-        <div class="mot-signature">
-            Muévete • Observa • Transfórmate
-        </div>
-
-        <h1>
-            CAMINATAS<br>
-            Y EXPERIENCIAS<br>
-            <span>REALES.</span>
-        </h1>
-
-        <p>
-            Conectamos <strong>anfitriones, viajeros y guías</strong>.
-            Descubre caminos auténticos con nuestra comunidad.
-        </p>
-
-    </div>
-
-    <div class="bottom-app-nav">
-
-        <div class="bottom-nav-container">
-
-            <div class="bottom-item"
-            onclick="window.location.href='https://www.motmotexperiencias.com/caminos.html'">
-
-                <div class="bottom-icon">
-                    <i data-lucide="route" class="w-5 h-5"></i>
-                </div>
-
-                <div class="bottom-title">
-                    Caminos
-                </div>
-
-                <div class="bottom-sub">
-                    Explorar rutas
-                </div>
-
-            </div>
-
-            <div class="bottom-item"
-            onclick="abrirComunidad()">
-
-                <div class="bottom-icon">
-                    <i data-lucide="users" class="w-5 h-5"></i>
-                </div>
-
-                <div class="bottom-title">
-                    Comunidad
-                </div>
-
-                <div class="bottom-sub">
-                    Caminantes
-                </div>
-
-            </div>
-
-            <div class="bottom-item"
-            onclick="window.location.href='https://www.motmotexperiencias.com/registro.html'">
-
-                <div class="bottom-icon">
-                    <i data-lucide="user" class="w-5 h-5"></i>
-                </div>
-
-                <div class="bottom-title">
-                    Perfil
-                </div>
-
-                <div class="bottom-sub">
-                    Ingresar
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
+<header class="hero" id="inicio">
+  <div class="tb">
+    <a class="br" href="#inicio" aria-label="Mot Mot Experiencias, inicio"><img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/cropped-logo-foto-de-perfil-instagram-1.png" alt="Mot Mot"><span>Experiencias · Santander</span></a>
+    <nav><a href="#experiencias">Experiencias</a><a href="#nosotros">Nosotros</a><a href="#comunidad">Comunidad</a></nav>
+  </div>
+  <div class="hc">
+    <small>Muévete · Observa · Transfórmate</small>
+    <h1>Descubre Santander <em>caminando.</em></h1>
+    <p>Hay territorios que no se conocen desde una ventana. Se descubren caminando sus senderos, escuchando sus historias y compartiendo con quienes los habitan. Todas las salidas parten de Barichara.</p>
+    <div class="hb"><a href="#experiencias" class="btn">Explorar experiencias</a><a href="#reservar" class="btn ol">Cómo reservar</a></div>
+  </div>
 </header>
 
-<div class="modal" id="modalComunidad">
+<div class="tr"><span>Operador oficial, RNT 90175</span><span>Guías y anfitriones locales</span><span>Salidas desde Barichara</span><span>Seguro en las caminatas guiadas</span></div>
 
-    <div class="modal-content">
+<section class="cat" id="experiencias"><div class="w">
+  <h2 class="sh">Experiencias que conectan con el territorio</h2>
+  <p class="sd">Cada experiencia tiene su propio recorrido, itinerario y tarifa: desde los senderos de piedra de Barichara hasta el fondo del Cañón del Chicamocha. Ábrela para ver el día paso a paso, qué incluye y todas sus fotos.</p>
+  <div class="fl" id="fl">
+    <button class="on" data-f="all">Todas</button><button data-f="guane">Barichara – Guane</button><button data-f="villanueva">Villanueva</button><button data-f="jordan">Cañón del Chicamocha</button><button data-f="urbano">Barichara urbano</button>
+  </div>
+  <div id="grid"></div>
+  <noscript><p class="sd">Activa JavaScript en tu navegador para ver las experiencias.</p></noscript>
+</div></section>
 
-        <div class="close-modal"
-        onclick="cerrarComunidad()">
-            <i data-lucide="x"></i>
-        </div>
+<section class="st" id="nosotros"><div class="w sg">
+  <div>
+    <h2 class="sh">El camino es mucho más que llegar a un destino</h2>
+    <p>Mot Mot Experiencias nace de una manera diferente de descubrir los territorios: caminando, observando y compartiendo.</p>
+    <p>Conectamos viajeros con guías, artesanos, anfitriones y comunidades locales para conocer la historia, la cultura y los paisajes de Santander.</p>
+    <div class="pt"><div><b>Territorio</b>Caminos y paisajes auténticos.</div><div><b>Comunidad</b>Personas que mantienen vivas sus tradiciones.</div><div><b>Aprendizaje</b>Historias y saberes locales.</div><div><b>Transformación</b>Viajar para observar de otra manera.</div></div>
+  </div>
+  <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/11/barichara-villanueva-11.jpg" alt="Paisaje rural de Santander" loading="lazy">
+</div></section>
 
-        <h2>
-            Comunidad de Caminantes
-        </h2>
+<section class="bk" id="reservar"><div class="w">
+  <h2 class="sh">Así reservas tu experiencia</h2>
+  <div class="sp">
+    <div><i>1</i><h3>Elige</h3><p>Abre la experiencia que te guste y revisa el itinerario, lo que incluye y la exigencia física.</p></div>
+    <div><i>2</i><h3>Consulta</h3><p>Desde la página de cada experiencia nos escribes por WhatsApp con la fecha y el número de personas.</p></div>
+    <div><i>3</i><h3>Confirma</h3><p>Reservas con el 50% de anticipo. Reembolso completo con más de 48 horas de antelación. <button class="lk" onclick="lg('terminos')">Ver términos</button></p></div>
+  </div>
+</div></section>
 
-        <p>
-            Somos una comunidad enfocada en conectar personas a través de
-            las caminatas, los senderos y las experiencias reales.
-        </p>
+<section class="cm" id="comunidad"><div class="w">
+  <div><h2 class="sh" style="font-size:clamp(1.6rem,3.5vw,2.3rem)">Los caminos también conectan personas</h2><p>Encuentra caminantes, comparte conocimientos, conoce guías y conecta con quienes disfrutan descubrir el mundo a pie.</p></div>
+  <a href="https://www.motmotexperiencias.com/registro.html" class="btn">Entrar a la comunidad</a>
+</div></section>
 
-        <p>
-            En Mot Mot puedes descubrir rutas, encontrar viajeros,
-            conectar con anfitriones locales, crear planes para caminar,
-            compartir conocimientos y conocer personas que recorren
-            tu mismo camino.
-        </p>
+<footer><div class="w">
+  <div class="fg">
+    <div><h4>Mot Mot Experiencias</h4><p>Muévete, observa y transfórmate a través de cada caminata.</p><a href="refugio_escuela.html">Asociación Refugio Escuela</a><a href="refugio_escuela.html">Pasaporte Territorial</a></div>
+    <div><h4>Explorar</h4><a href="#experiencias">Todas las experiencias</a><a href="#nosotros">Nuestra historia</a><a href="#comunidad">Comunidad</a></div>
+    <div><h4>Información</h4><button onclick="lg('terminos')">Términos y condiciones</button><button onclick="lg('datos')">Tratamiento de datos</button><button onclick="lg('cookies')">Política de cookies</button><button onclick="lg('escnna')">Prevención ESCNNA</button><button onclick="lg('sostenibilidad')">Turismo responsable</button></div>
+    <div><h4>Contacto</h4><p>caminatas@motmotexperiencias.com</p><p>Barichara · Santander · Colombia</p><p>Operador turístico, RNT 90175</p><a href="https://wa.me/573132501446" target="_blank" rel="noopener">WhatsApp</a></div>
+  </div>
+  <div class="fb">© 2026 Mot Mot Experiencias · Todos los derechos reservados.</div>
+</div></footer>
 
-        <p>
-            También puedes convertirte en guía, crear experiencias,
-            ofrecer actividades con enfoque en senderismo o simplemente
-            recibir caminantes y compartir tu territorio.
-        </p>
+<div id="det" role="dialog" aria-modal="true" aria-label="Detalle de la experiencia"><div class="dt"><button class="btn dk" onclick="back()">← Volver</button><span id="dt"></span><button class="btn dk" id="shb" onclick="share()">Compartir</button></div><div id="dc"></div></div>
 
-        <a href="https://www.motmotexperiencias.com/registro.html"
-        class="modal-btn">
-            Entrar a la comunidad
-        </a>
-
-    </div>
-
+<div id="lb" role="dialog" aria-label="Galería de fotos" onclick="if(event.target===this)closeLb()">
+  <button id="lbx" onclick="closeLb()" aria-label="Cerrar">✕</button>
+  <button id="lbp" onclick="openLb(ix-1)" aria-label="Foto anterior">‹</button>
+  <img id="lbi" alt="">
+  <button id="lbn" onclick="openLb(ix+1)" aria-label="Foto siguiente">›</button>
+  <div id="lbc"></div>
 </div>
 
-<div class="modal" id="modalLegal">
-    <div class="modal-content">
-        <div class="close-modal" onclick="cerrarModalLegal()">
-            <i data-lucide="x"></i>
-        </div>
-        <h2 id="modalLegalTitulo">Título</h2>
-        <div id="modalLegalContenido">
-            <p>Contenido legal.</p>
-        </div>
-    </div>
+<div id="lgm" role="dialog" aria-modal="true" onclick="if(event.target===this)this.classList.remove('on')"><div><h3 id="lt"></h3><div id="ltx"></div><button class="btn dk" onclick="document.getElementById('lgm').classList.remove('on')">Cerrar</button></div></div>
+
+<div id="ckb" role="dialog" aria-label="Cookies">
+  <h2>🍪 Cookies y privacidad</h2>
+  <p>Usamos cookies necesarias para que el sitio funcione y, si lo aceptas, cookies analíticas para entender cómo se usa. <button class="lk" onclick="lg('cookies')">Política de cookies</button></p>
+  <div class="ckr"><button class="btn" onclick="ck('aceptadas')">Aceptar todas</button><button class="btn gh" onclick="ck('rechazadas')">Solo necesarias</button></div>
 </div>
-
-<footer class="footer">
-
-    <div class="footer-container">
-
-        <div class="footer-grid">
-
-            <div>
-                <h3>Nosotros</h3>
-                <p>
-                    Mot Mot Experiencias conecta viajeros,
-                    anfitriones y guías a través del senderismo,
-                    la cultura y los caminos reales.
-                </p>
-                <br>
-                <a href="refugio_escuela.html" class="modal-btn" style="padding: 10px 18px; font-size: 0.85rem; margin-top: 5px;">
-                    Asociación Refugio Escuela
-                </a>
-            </div>
-
-            <div>
-                <h3>Sostenibilidad</h3>
-
-                <p>
-                    Promovemos caminatas responsables,
-                    conservación ambiental y turismo regenerativo
-                    en los territorios.
-                </p>
-            </div>
-
-            <div>
-                <h3>Legal</h3>
-
-                <a href="javascript:void(0)" onclick="abrirModalLegal('terminos')">Términos y condiciones</a><br>
-                <a href="javascript:void(0)" onclick="abrirModalLegal('datos')">Tratamiento de datos</a><br>
-                <a href="javascript:void(0)" onclick="abrirModalLegal('cookies')">Política de cookies</a><br>
-                <a href="javascript:void(0)" onclick="abrirModalLegal('escnna')">Prevención ESCNNA</a>
-            </div>
-
-            <div>
-                <h3>Contacto</h3>
-
-                <p>
-                    caminatas@motmotexperiencias.com
-                </p>
-
-                <p>
-                    Colombia • Andes Orientales
-                </p>
-            </div>
-
-        </div>
-
-        <div class="footer-bottom">
-            © 2026 Mot Mot Experiencias — Todos los derechos reservados.
-        </div>
-
-    </div>
-
-</footer>
 
 <script>
+const B='https://inmobiliariabarichara.wordpress.com/wp-content/uploads/';
+const $=s=>document.querySelector(s);
+const fm=n=>'$'+String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'.')+' COP';
+const ul=a=>a.map(t=>`<li>${t}</li>`).join('');
+const T0=document.title;
 
-lucide.createIcons();
+/* Analítica: solo se activa si la persona acepta las cookies */
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}
+let gaOn=false;
+function loadGA(){if(gaOn)return;gaOn=true;const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-8WBQQMD2C';document.head.appendChild(s);gtag('js',new Date());gtag('config','G-8WBQQMD2C')}
+const track=n=>{if(gaOn)gtag('event','clic_reserva',{event_label:n})};
 
-/* =========================
-   LÓGICA DE COOKIES ANIMADAS
-========================= */
+const GAL={
+guane:[['2026/09/img_20260830_080348.jpg','Inicio de ruta hacia Guane'],['2026/05/whatsapp-image-2025-11-04-at-3.12.53-pm.jpeg','Camino Real empedrado'],['2026/05/whatsapp-image-2025-10-31-at-9.50.30-am-2.jpeg','Taller de la artesana Janeth'],['2026/11/img_20250804_102214.jpg','Tramo histórico Barichara – Guane'],['2026/09/img_20260110_113237.jpg','Llegada a Guane'],['2026/11/img_20260110_113352.jpg','Entorno de Guane'],['2026/09/img_20260901_071831.jpg','Regreso por el Camino Ancestral'],['2026/09/img_20260901_090058_1.jpg','Sendero ancestral de regreso a Barichara']],
+villa:[['2026/11/barichara-villanueva-7.jpg','Sendero hacia Villanueva'],['2026/11/barichara-villanueva-8.jpg','Paisaje rural de la ruta'],['2026/11/barichara-villanueva-7-1.jpg','Tramo de caminata'],['2026/11/barichara-villanueva-6.jpg','Camino veredal'],['2026/11/barichara-villanueva-5.jpg','Vistas de la zona'],['2026/11/barichara-villanueva-4.jpg','Sendero de herradura'],['2026/11/barichara-villanueva-9.jpg','Trayecto hacia Villanueva'],['2026/11/barichara-villanueva-2-1.jpg','Entorno natural'],['2026/11/barichara-villanueva-11.jpg','Llegada a Villanueva'],['2026/11/barichara-villanueva-10.jpg','Pueblo de Villanueva'],['2026/11/don-nicodemus-2.jpg','Taller de cestería de Don Nicodemus'],['2026/11/don-nicodemus-1.jpg','Tejido artesanal en canasto'],['2026/11/don-nicodemus.jpg','Maestro artesano Don Nicodemus'],['2026/11/don-nicodemus-3.jpg','Canastos elaborados en el taller']],
+jordan:[['2026/09/1.jpeg','Vista del Cañón del Chicamocha'],['2026/11/img_20261007_140056.jpg','Borde del cañón, antes de Rancho Alegre'],['2026/09/img_20240213_094707.jpg','Sendero hacia Jordán'],['2026/09/img_20240620_063403.jpg','Bosque seco tropical en el cañón'],['2026/11/jordan-5.jpg','Descenso por el cañón'],['2026/11/jordan-4.jpg','Miradores naturales del descenso'],['2026/11/jordan-3.jpg','Camino histórico hacia Jordán'],['2026/11/jordan-2.jpg','Paredes del Cañón del Chicamocha'],['2026/11/jordan-6.jpg','Tramo de descenso'],['2026/11/jordan-9.jpg','Avance hacia el fondo del cañón'],['2026/11/jordan-8.jpg','Paisaje de cañón'],['2026/11/jordan-7.jpg','Aproximación a Jordán'],['2026/05/img_20250927_170809.jpg','Jordán, donde estuvo el primer peaje de Colombia'],['2026/11/img20250927120453_burst000_cover.jpg','Cascada y piscina natural'],['2026/11/img_20251126_152037.jpg','Descanso en la cascada']],
+pueblo:[['2026/11/img_20251121_162629.jpg','Calles empedradas de Barichara'],['2026/09/img_20260807_101145.jpg','Arquitectura y miradores del pueblo'],['2026/11/img_20260310_164859.jpg','Recorrido patrimonial a pie'],['2026/11/img_20251213_094313.jpg','Historia y patrimonio local']],
+gastro:[['2026/11/barichara-tour-gastronomico.jpg','Sabores y tradición en Barichara'],['2026/11/flan-tour-gastronomico.jpeg','Postres y dulces del recorrido'],['2026/05/whatsapp-image-2025-10-31-at-11.09.04-am-1.jpeg','Paradas con historia local']]
+};
 
-document.addEventListener("DOMContentLoaded", () => {
-    // Si no han sido aceptadas, mostramos la tarjeta flotante tras 1 segundo
-    if(localStorage.getItem("motmot_cookies") !== "aceptadas"){
-        setTimeout(() => {
-            document.getElementById("cookiesBox").classList.add("show");
-        }, 1000);
-    } else {
-        document.getElementById("cookiesContainer").style.display = "none";
-    }
+const RS_G='Edad mínima 6 años, con autonomía motriz y adulto responsable. No apto con inestabilidad o dolor en cadera, rodilla, tobillo o columna: algunos escalones superan los 20 cm y pueden resbalar.';
+const RS_V='Requiere condición física autónoma, calzado con buen agarre, hidratación y protección solar. No apto con lesiones articulares activas o movilidad reducida severa.';
+const RS_J='Edad mínima 14 años, con experiencia previa comprobada en montaña y adulto acompañante. Desnivel principal de unos 1.483 m (de 1.660 a 458 m.s.n.m.) y 28 °C a 38 °C en Jordán. No apto con cirugías o lesiones de cadera, rodilla, tobillo o columna, vértigo severo, patologías cardíacas graves, hipertensión no controlada, asma severa, obesidad o embarazo.';
+const RS_P='Calles empedradas, escalones y pendientes (17 °C a 31 °C). Edad mínima sugerida 5 años con adulto responsable. No apto con movilidad reducida severa, silla de ruedas o inestabilidad marcada sobre piedra.';
+const MULA='Mula o mula de rescate (si se necesita, se puede llamar)';
+const BR={
+t:['Calzado con buen agarre','Agua suficiente 1 litro','Protección solar y gorra','Ropa cómoda para caminar'],
+j:['Calzado de montaña con buen agarre','Agua suficiente 2 litros','Protección solar y gorra','Ropa de baño y toalla para la piscina'],
+u:['Calzado cómodo para calles de piedra','Agua','Protección solar y gorra']
+};
+
+const PR=[
+{i:'entre-dos-caminos',c:'guane',l:'Barichara · Guane',n:'Senderismo entre dos caminos: circuito Barichara y Guane',t:'Circuito patrimonial',p:220000,g:'guane',f:[0,1,2,3,4,5,6,7],b:'t',
+m:['Jornada completa','6,62 km de ida y 9,9 km de regreso','Media a alta','Sales y regresas a Barichara'],
+d:'Una jornada de senderismo para recorrer la conexión entre Barichara y Guane por dos caminos distintos: bajas por el Camino Real, conoces el taller de una artesana, almuerzas en Guane y vuelves a pie por el Camino Ancestral.',
+it:[['8:30 am Salida de Barichara','Empezamos a pie por el Camino Real empedrado: 6,62 km entre 1.313 y 1.027 m.s.n.m., con temperaturas de 22 °C a 31 °C.'],['9:30 am Taller de la artesana Janeth','A mitad de camino paramos para conocer su oficio con la fibra de  platano.'],['11:30 am Ingreso al museo palenteológico y arqueológico de Guane','Ingresamos al museo para conocer su historia y colección.'],['12:30 pm Almuerzo en Guane','Tiempo para conocer el corregimiento, miradores y almorzamos.'],['2:00 pm Regreso por el Camino Ancestral','Volvemos a pie por el Camino Ancestral o Tobares: 9,9 km, 541 m de ascenso acumulado y unas 3,5 horas de marcha.'],[' 5:30 pm Llegada a Barichara','Cerramos el circuito en el pueblo.']],
+inc:['Guía profesional','Póliza de seguro','Snacks','Senderismo guiado por el Camino Real de Barichara a Guane','Visita al taller de Janeth','Ingreso al museo Palenteológico y Arqueológico de Guane','Almuerzo en Guane','Senderismo de regreso guiado por el Camino Ancestral de Guane a Barichara'],no:['Transporte de regreso a Barichara en caso de no querer seguir con el senderismo en algún punto, este valor  puede estar desde $5.000 COP hasta $50.000 COP dependiendo del lugar y tipo de transporte que se tome (bus, taxi o tuc tuc)','Hidratación y alimentación no incluidas en la ruta','Guías bilingües de inglés, francés o alemán pueden estar disponibles bajo solicitud, y tener un costo adicional'],
+r:'Más que la edad, lo determinante aquí es tener buena movilidad, equilibrio y estabilidad para caminar en ascenso y descenso, con pendientes, escalones de piedra de 20 cm o más que debes poder subir y bajar con seguridad. Recuerda que hay exposición solar durante la ruta. Edad mínima sugerida de 12 años con adulto responsable; bajo criterio y responsabilidad de sus acompañantes, considerando la exigencia y el esfuerzo extra del camino. No apto con cirugías recientes, lesiones o inestabilidad en cadera, rodilla, tobillo o columna, vértigo severo, patologías cardíacas graves o embarazo.'},
+
+{i:'camino-real-ruta-de-piedra',c:'guane',l:'Barichara · Guane',n:'Senderismo por el Camino Real: la ruta de piedra',t:'Caminata esencial',p:95000,g:'guane',f:[4,1,3,5],b:'t',
+m:['Unas 3 horas','6,62 km de bajada','Baja a media','Sales de Barichara, terminas en Guane el senderismo y regresamos en bus'],
+d:'Desciende desde la parte alta de Barichara, junto al monumento a Bolívar, por una senda de piedra que guarda huellas de fósiles marinos y siglos de memoria. Lo que comenzaron abriendo los indígenas guanes, y que luego se volvió eje de intercambio de quina, algodón, tabaco, sombreros y oro en tiempos de Geo von Lengerke, Mientras avanzas por el cañón del río Suárez, el paisaje rural se abre ante ti con la serranía y el río a lo lejos mientras te acompañan las cabras  en medio del bosque seco tropical.',
+it:[['8:30 am Salida de Barichara','Iniciamos la bajada por el Camino Real, Monumento Nacional.'],['Camino empedrado','6,62 km entre 1.313 y 1.027 m.s.n.m., con 364 m de desnivel principal, bosque seco tropical y piedra bajo los pies.'],['11:00 am Llegada a Guane','Recorrido por el corregimiento de Guane, tiempo para fotos, probar el sabajón y la chicha de Guane, ir al mirador o conocer el museo palenteológico y arqueológico.'],['12:30 Regreso en bus','Transporte compártido en bus intermunicipal de Guane a Barichara.']],
+inc:['Guía profesional','Póliza de seguro','Snack','Transporte en bus de Guane a Barichara'],no:['Almuerzo o hidratación','Ingreso al museo Palenteológico y Arqueológico de Guane ni a talleres artesanales durante la ruta','Transporte en caso de no querer seguir con el senderismo en algún punto del camino, este valor puede estar desde $5.000 COP hasta $35.000 COP dependiendo del tipo de transporte que se tome (bus, taxi o tuc tuc)'],r:RS_G},
+
+{i:'camino-real-con-almuerzo',c:'guane',l:'Barichara · Guane',n:'Senderismo por el Camino Real a Guane: Visita Artesana + Almuerzo',t:'Caminata y mesa',p:150000,g:'guane',f:[2,1,3,4,5,0],b:'t',
+m:['Jornada de caminata','6,62 km de bajada','Baja a media','Sales de Barichara, terminas en Guane'],
+d:'Bajas por el Camino Real, visitas el taller de la artesana Janeth y almuerzas en Guane. Senderismo, oficio artesanal y sabores locales en una sola salida.',
+it:[[' 8:30 am Inicio senderismo, una ruta por Camino Real','Bajamos 6,62 km por el sendero empedrado, entre 1.313 y 1.027 m.s.n.m.'],['09:30 am Taller de la artesana Janeth','Visitamos su taller de platano y conocemos su oficio.'],['11:30 am LLegamos a Guane','Almorzamos en el corregimiento y regresamo a Barichara en bus.'],['12:30 am Regreso a Barichara','Transporte de Guane a Barichara en Bus incluido, si quieres regresar en Tuc Tuc puedes pagar el adicional de 25 mil y caben 3 personas.']],
+inc:['Guía profesional','Póliza de seguro','Refrigerio','Visita al taller de Janeth ','Almuerzo en Guane','Transporte Guane Barichara en Bus'],no:['Transporte en caso de no querer seguir con el senderismo en algún punto del camino, este valor puede estar desde $5.000 COP hasta $35.000 COP dependiendo del tipo de transporte que se tome (bus, taxi o tuc tuc)','Ingreso al museo Palenteológico','Hidratación, alimentación no incluida en el plan'],r:RS_G},
+
+{i:'senderos-de-villanueva',c:'villanueva',l:'Barichara · Villanueva',n:'Senderismo a Villanueva: caminata esencial',t:'Senderismo',p:85000,g:'villa',f:[0,1,2,3,4,5,6,7,8,9],b:'t',
+m:['3 a 4 horas','Ruta rural hasta Villanueva (1.660 m.s.n.m.)','Media','Salida compartida, mínimo 4 personas'],
+d:'Recorre los 9 kilómetros que unen a Barichara con Villanueva en una caminata de unas 3 horas bordeando el imponente Cañón del Suárez. Este antiguo corredor —trazado originalmente por los indígenas guanes y testigo del paso de Simón Bolívar y sus tropas, para quienes se levantó una hacienda de descanso en el trayecto— guarda además el rastro de los vecinos de veredas como El Choro y Macaregua que dieron origen a Villanueva en 1948. Con un trazado amable y vistas abiertas sobre el cañón, es una experiencia perfecta para caminar sin afán entre naturaleza e historia viva.',
+it:[['8:30 am Salida de Barichara','Tomamos los senderos rurales hacia Villanueva.'],['Caminos, mariposario al aire libre y paisaje rural','Entre 3 y 4 horas de marcha, con paradas para hidratarnos y disfrutar las vistas.'],['12:30 pm Llegada a Villanueva','Al llegar a Villanueva tendrás tiempo libre para disfrutar de su gastronomía local antes de volver: puedes almorzar comida típica santandereana en el reconocido restaurante Villa Chala y cerrar con broche de oro en la tradicional Heladería El Nevado —un clásico artesanal desde 1972 famoso por sus sabores exóticos como yuca con dulce de frijol, plátano frito con queso y bocadillo, chicha, corozo o aguacate, además de opciones tradicionales y sin azúcar—. Ten presente que el bus de regreso sale a las 2:10 p. m. en punto.'],['2:10 pm Regreso a Barichara','Volvemos en transporte compartido.']],
+inc:['Guía profesional','Póliza de seguro','Snacks de ruta'],no:['Almuerzo','Helado','Taller de cestería','Transporte de regreso'],r:RS_V+' Salida sujeta a un mínimo de 4 participantes.'},
+
+{i:'villanueva-y-sus-oficios',c:'villanueva',l:'Barichara · Villanueva',n:'Villanueva y sus oficios: experiencia clásica',t:'Cultura y artesanía',p:225000,g:'villa',f:[10,12,11,13,0,1,2,8,9],b:'t',
+m:['Jornada completa','Caminata de 3 a 4 horas','Media','Mínimo 3 personas'],
+d:'Caminas hasta Villanueva, compartes un almuerzo típico y conoces el oficio de la cestería con Don Nicodemus. Te llevas tu propio canasto.',
+it:[['Caminata a Villanueva','De 3 a 4 horas por senderos rurales.'],['Almuerzo en Villa Chalá','Cocina santandereana en el Restaurante Villa Chalá (Cl. 15 #15-74): cabro con pepitoria, carne oreada, arepas santandereanas, bandejas mixtas o trucha.'],['Vía El Caucho','Tomamos transporte hacia el taller.'],['Taller de Don Nicodemus','Conoces y practicas el oficio de la cestería, y te llevas tu canasto.'],['Regreso a Barichara','Volvemos en transporte.']],
+inc:['Guía profesional, póliza de seguro y snacks','Caminata Barichara – Villanueva','Almuerzo típico en Villa Chalá','Transporte vía El Caucho','Taller de cestería con Don Nicodemus','Tu canasto','Regreso a Barichara'],no:['Helado artesanal'],r:RS_V+' Salida sujeta a un mínimo de 3 personas.'},
+
+{i:'villanueva-sin-prisa',c:'villanueva',l:'Barichara · Villanueva',n:'Villanueva sin prisa: experiencia súper premium',t:'Experiencia completa',p:255000,g:'villa',f:[12,10,11,13,8,9,0,1],b:'t',
+m:['Jornada completa','Caminata de 3 a 4 horas','Media','Mínimo 2 personas'],
+d:'La versión más completa de Villanueva: caminata, almuerzo reforzado, helado artesanal de El Nevado y taller de cestería con Don Nicodemus. Te llevas tu canasto.',
+it:[['Caminata a Villanueva','De 3 a 4 horas por senderos rurales.'],['Almuerzo reforzado en Villa Chalá','Cocina santandereana en el Restaurante Villa Chalá (Cl. 15 #15-74): cabro con pepitoria, carne oreada, arepas, bandejas mixtas o trucha.'],['Helado en El Nevado','Heladería El Nevado (Cra. 14 #14-32), tradición familiar de unos 50 años: yuca rellena de dulce de frijol o arequipe, plátano frito, corozo, borojó o queso con bocadillo.'],['Taller de Don Nicodemus','Vía El Caucho, aprendes cestería y te llevas tu canasto.'],['Regreso a Barichara','Volvemos en transporte.']],
+inc:['Guía profesional, póliza de seguro y snacks','Caminata Barichara – Villanueva','Almuerzo reforzado en Villa Chalá','Helado artesanal en El Nevado','Taller de cestería con Don Nicodemus','Tu canasto','Transporte vía El Caucho y regreso a Barichara'],no:[],r:RS_V+' Salida sujeta a un mínimo de 2 personas.'},
+
+{i:'descenso-al-chicamocha',c:'jordan',l:'Cañón del Chicamocha · Jordán',n:'El descenso al corazón del Chicamocha',t:'Expedición compartida',p:580000,g:'jordan',f:[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14],b:'j',
+m:['Día completo, salida 4:00 a. m.','Descenso de ~9 km (unas 4 horas)','Alta','Salida compartida, mínimo 3 viajeros'],
+d:'Un descenso desde el borde del Cañón del Chicamocha hasta Jordán, donde funcionó el primer peaje de Colombia. Senderismo, historia, cascada, piscina y almuerzo en un solo día.',
+it:[['4:00 a. m., salida de Barichara','Salimos en carro desde tu hotel o el parque principal hasta el borde del cañón, sector antes de Rancho Alegre. Empezamos temprano por seguridad.'],['Descenso a Jordán','Unos 9 km, de 1.660 a 458 m.s.n.m. (4 horas aprox., según el ritmo del grupo o imprevistos), con refrigerio en el camino.'],['Jordán, el primer peaje de Colombia','Punto al que convergían las rutas hacia Bucaramanga y el río Magdalena.'],['Cascada','Caminata de 30 minutos de ida y 30 de regreso, con refrigerio.'],['Piscina y almuerzo','Pasadía en piscina y almuerzo en Jordán.'],['Regreso a Barichara','Volvemos en transporte el mismo día.']],
+inc:['Transporte Barichara – borde del cañón y Jordán – Barichara','Guía y póliza de seguro','Refrigerios en el camino y en la cascada','Caminata a la cascada','Pasadía en piscina','Almuerzo'],no:[MULA],r:RS_J,
+x:'Grupos de 6 personas: $600.000 por persona, con hasta 2 vehículos y 2 guías.'},
+
+{i:'chicamocha-a-tu-ritmo',c:'jordan',l:'Cañón del Chicamocha · Jordán',n:'El Chicamocha a tu ritmo: expedición privada',t:'Experiencia privada',p:750000,g:'jordan',f:[4,5,0,6,7,12,13,14],b:'j',
+m:['Día completo, salida 4:00 a. m.','Descenso de ~9 km (unas 4 horas)','Alta','Privada, desde 2 personas'],
+d:'La misma expedición a Jordán, solo con tu grupo: vehículo privado desde tu hotel y un guía dedicado durante toda la jornada.',
+it:[['4:00 a. m., salida privada','Un vehículo privado te recoge en tu hotel y te lleva al borde del cañón, sector antes de Rancho Alegre.'],['Descenso a Jordán','Unos 9 km hasta Jordán (458 m.s.n.m.), con tu guía dedicado y refrigerios.'],['Cascada','Caminata de 30 minutos de ida y 30 de regreso.'],['Piscina y almuerzo','Pasadía en piscina y almuerzo en Jordán.'],['Regreso privado a Barichara','Volvemos en vehículo privado el mismo día.']],
+inc:['Vehículo privado desde tu hotel a las 4:00 a. m.','Guía dedicado y póliza de seguro','Refrigerios','Caminata a la cascada','Pasadía en piscina','Almuerzo','Regreso privado a Barichara'],no:[MULA],r:RS_J},
+
+{i:'barichara-a-pie',c:'urbano',l:'Barichara · Centro histórico',n:'Barichara a pie: historias entre calles de piedra',t:'Walking tour compartido',p:50000,g:'pueblo',f:[0,1,2,3],b:'u',
+m:['2 horas','Casco urbano de Barichara','Suave a media','Compartido, desde 1 persona'],
+d:'Recorres el casco histórico de Barichara, Monumento Nacional, con un guía local: calles de piedra, arquitectura en tapia pisada, memoria e historias.',
+it:[['Punto de encuentro en Barichara','Iniciamos el recorrido compartido con tu guía local.'],['Casco histórico','Dos horas a pie por calles empedradas, con pendientes y escalones, para conocer la historia del pueblo y su arquitectura en tapia pisada.']],
+inc:['Guía local','Póliza de seguro','Recorrido compartido'],no:[],r:RS_P},
+
+{i:'barichara-en-privado',c:'urbano',l:'Barichara · Centro histórico',n:'Barichara en privado: papel, tradición y sabores',t:'Walking tour privado',p:100000,g:'pueblo',f:[1,0,2,3],b:'u',
+m:['Recorrido a pie','Casco urbano de Barichara','Suave a media','Privado'],
+d:'Un recorrido privado que une el patrimonio de Barichara con sus saberes locales: taller de papel, prueba de hormigas culonas y una parada por café.',
+it:[['Recorrido privado','Caminamos solo con tu grupo por el casco histórico, con guía local.'],['Taller de papel','Entramos a un taller para conocer el oficio.'],['Hormigas culonas','Pruebas este sabor santandereano.'],['Café local','Hacemos una parada por un buen café.']],
+inc:['Recorrido guiado privado','Entrada al taller de papel','Prueba de hormigas culonas','Parada por café local'],no:[],r:RS_P+' Informa con anticipación si tienes restricciones alimentarias.'},
+
+{i:'barichara-a-bocados',c:'urbano',l:'Barichara · Gastronomía local',n:'Barichara a bocados: sabores con historia',t:'Ruta gastronómica',p:190000,g:'gastro',f:[0,1,2],b:'u',
+m:['2,5 a 3 horas','Recorrido a pie por Barichara','Suave a media','Degustación guiada'],
+d:'Descubre la identidad de Barichara a través de sus sabores: comida típica, postres, café, chocolate y sorpresas locales, con un guía que conecta cada parada con la historia del pueblo.',
+it:[['Caminata guiada','Recorremos lugares ligados a la historia y la identidad de Barichara.'],['Comida típica y postres','En cada parada probamos algo distinto.'],['Café, chocolate y sorpresas locales','También hacen parte del recorrido.']],
+inc:['Guía local','Comida típica','Postres','Café y chocolate','Sorpresas locales'],no:[],r:RS_P+' Informa con anticipación alergias o restricciones alimentarias.'}
+];
+
+const pic=(p,k=0)=>B+GAL[p.g][p.f[k]][0];
+
+function draw(f='all'){
+  $('#grid').innerHTML=PR.filter(p=>f==='all'||p.c===f).map(p=>`<article class="card"><button class="cim" onclick="go('${p.i}')" aria-label="Ver ${p.n}"><img loading="lazy" decoding="async" src="${pic(p)}" alt="${p.n}"><span class="tag">${p.t}</span></button><div class="cb"><div class="loc">${p.l}</div><h3>${p.n}</h3><p>${p.d}</p><div class="mt"><span>${p.m[0]}</span><span>Exigencia ${p.m[2].toLowerCase()}</span></div><div class="pr"><div><small>Por persona</small><b>${fm(p.p)}</b></div><button class="btn dk" onclick="go('${p.i}')">Ver experiencia</button></div></div></article>`).join('');
+}
+document.querySelectorAll('#fl button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#fl button').forEach(x=>x.classList.remove('on'));b.classList.add('on');draw(b.dataset.f)});
+
+let via=0,cur=[],ix=0;
+function go(id){via=1;location.hash=id}
+function back(){via?history.back():(location.hash='experiencias')}
+function route(){const p=PR.find(x=>x.i===location.hash.slice(1));p?show(p):hide()}
+function hide(){via=0;closeLb();$('#det').classList.remove('on');document.body.style.overflow='';document.title=T0}
+
+function share(){
+  const u=location.href,b=$('#shb');
+  if(navigator.share){navigator.share({title:document.title,url:u}).catch(()=>{})}
+  else if(navigator.clipboard){navigator.clipboard.writeText(u).then(()=>{b.textContent='¡Enlace copiado!';setTimeout(()=>b.textContent='Compartir',2000)}).catch(()=>{})}
+}
+
+function show(p){
+  cur=p.f.map(k=>GAL[p.g][k]);
+  const wa='https://wa.me/573132501446?text='+encodeURIComponent('Hola Mot Mot, quiero reservar "'+p.n+'" ('+fm(p.p)+' por persona).\nFecha tentativa: \nNúmero de personas: ');
+  const lab=['Duración','Recorrido','Exigencia','Salida y grupo'];
+  const nG=cur.length;
+  $('#dc').innerHTML=`<div class="dh"><img src="${pic(p)}" alt=""><div><p>${p.l} · ${p.t}</p><h1>${p.n}</h1></div></div>
+  <div class="fx">${p.m.map((v,k)=>`<div><small>${lab[k]}</small><b>${v}</b></div>`).join('')}</div>
+  <div class="w dl"><div class="ds">
+    <h2>La experiencia</h2><p>${p.d}</p>${p.x?`<p class="nt2"><b>Grupos grandes:</b> ${p.x}</p>`:''}
+    <div class="gl">${cur.slice(0,7).map((f,k)=>`<button onclick="openLb(${k})" aria-label="Ver foto ${k+1}"><img loading="lazy" decoding="async" src="${B+f[0]}" alt="${f[1]}">${k===6&&nG>7?`<span class="mo">+${nG-6}</span>`:''}</button>`).join('')}</div>
+    <p class="nt2">Toca una foto para ampliarla y deslizar entre todas.</p>
+    <h2>Itinerario</h2><ol class="it">${p.it.map(s=>`<li><h4>${s[0]}</h4><p>${s[1]}</p></li>`).join('')}</ol>
+    <h2>Qué incluye</h2><div class="ic"><div><h4>Incluye</h4><ul class="y">${ul(p.inc)}</ul></div>${p.no.length?`<div><h4>No incluye</h4><ul class="n">${ul(p.no)}</ul></div>`:''}</div>
+    <h2>Qué llevar</h2><ul class="bl">${ul(BR[p.b])}</ul>
+    <h2>Requisitos y seguridad</h2><p>${p.r}</p>
+  </div>
+  <aside class="rv"><div><small>Por persona</small><b>${fm(p.p)}</b></div><a class="btn" href="${wa}" target="_blank" rel="noopener" data-n="${p.n}" onclick="track(this.dataset.n)">Reservar por WhatsApp</a><p class="nt">Se reserva con el 50% de anticipo. Reembolso completo con más de 48 horas de antelación. <button class="lk" onclick="lg('terminos')">Ver términos</button></p></aside></div>
+  <section class="fin"><h2>¿Te gustaría vivir este camino?</h2><p>Si ya conoces la experiencia y quieres hacerla, te ayudamos a coordinar la fecha y la logística.</p><a class="btn" href="${wa}" target="_blank" rel="noopener" data-n="${p.n}" onclick="track(this.dataset.n)">Reservar por WhatsApp</a></section>`;
+  $('#dt').textContent=p.n;document.title=p.n+' | Mot Mot Experiencias';
+  $('#det').classList.add('on');$('#det').scrollTop=0;document.body.style.overflow='hidden';
+}
+
+function openLb(k){ix=(k+cur.length)%cur.length;$('#lbi').src=B+cur[ix][0];$('#lbi').alt=cur[ix][1];$('#lbc').textContent=(ix+1)+' / '+cur.length+' · '+cur[ix][1];$('#lb').classList.add('on')}
+function closeLb(){$('#lb').classList.remove('on')}
+let tx=0;
+$('#lb').addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+$('#lb').addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)openLb(ix+(d<0?1:-1))});
+document.addEventListener('keydown',e=>{
+  const o=$('#lb').classList.contains('on');
+  if(e.key==='Escape'){if(o)closeLb();else if($('#lgm').classList.contains('on'))$('#lgm').classList.remove('on');else if($('#det').classList.contains('on'))back()}
+  if(o&&e.key==='ArrowRight')openLb(ix+1);
+  if(o&&e.key==='ArrowLeft')openLb(ix-1);
 });
 
-function aceptarCookies(){
-    localStorage.setItem("motmot_cookies","aceptadas");
-    document.getElementById("cookiesBox").classList.remove("show");
-    
-    // Ocultar del DOM tras terminar la animación de bajada (0.6s)
-    setTimeout(() => {
-        document.getElementById("cookiesContainer").style.display = "none";
-    }, 600);
-}
+/* Políticas */
+const MAIL='caminatas@motmotexperiencias.com';
+const LG={
+terminos:['Términos y condiciones',`<p><b>1. Quiénes somos.</b> Mot Mot Experiencias es un operador turístico con Registro Nacional de Turismo (RNT) 90175. Las salidas parten de Barichara, Santander.</p>
+<p><b>2. Qué incluye cada experiencia.</b> Cada experiencia incluye únicamente lo que su página describe en “Incluye”. Lo que aparece en “No incluye” corre por cuenta del viajero. Los precios están en pesos colombianos (COP) y son por persona.</p>
+<p><b>3. Reserva y pago.</b> Una experiencia se reserva con el 50% de anticipo, una vez confirmadas la fecha y la disponibilidad. El saldo se acuerda con el equipo antes de la salida.</p>
+<p><b>4. Cancelaciones y reembolsos.</b></p>
+<ul><li>Con más de 48 horas de antelación: reembolso completo.</li><li>Entre 48 y 24 horas: reembolso del 50%.</li><li>Con menos de 24 horas: no es reembolsable.</li></ul>
+<p><b>5. Mínimo de personas.</b> Algunas experiencias requieren un mínimo de participantes, indicado en su página. Si no se completa, el equipo se comunicará contigo para acordar una alternativa.</p>
+<p><b>6. Condición física y salud.</b> Lee los requisitos y restricciones de la experiencia e informa con honestidad sobre lesiones, condiciones de salud, alergias o restricciones alimentarias. Por seguridad, el equipo puede negar la participación a quien no cumpla los requisitos.</p>
+<p><b>7. Seguridad.</b> Las caminatas implican riesgos propios de la naturaleza: terreno irregular, clima, sol y altura. El viajero se compromete a seguir las indicaciones del guía, quien puede modificar o suspender el recorrido cuando las condiciones de seguridad lo exijan.</p>
+<p><b>8. Menores de edad.</b> Deben cumplir la edad mínima de cada experiencia y estar acompañados por un adulto responsable.</p>
+<p><b>9. Seguro.</b> Las experiencias que lo indican en “Incluye” cuentan con póliza de seguro o de asistencia.</p>
+<p><b>10. Cambios.</b> Estos términos pueden actualizarse; aplican los vigentes al momento de la reserva.</p>`],
+datos:['Tratamiento de datos personales',`<p>En cumplimiento de la Ley Estatutaria 1581 de 2012 y sus normas reglamentarias, Mot Mot Experiencias (RNT 90175) es responsable del tratamiento de tus datos personales. Contacto: ${MAIL}.</p>
+<p><b>Datos que recogemos.</b> Nombre y datos de contacto (teléfono, correo) y, cuando es necesario para tu seguridad, información sobre condiciones de salud, alergias o restricciones alimentarias.</p>
+<p><b>Para qué los usamos.</b> Para atender consultas y reservas, coordinar la logística y las pólizas de seguro, comunicarnos contigo antes y después de la experiencia y cumplir obligaciones legales.</p>
+<p><b>Datos sensibles.</b> Los datos de salud son sensibles. Responder sobre ellos es opcional, pero sin esa información podríamos no garantizar tu seguridad en la experiencia. Solo los usamos para ese fin.</p>
+<p><b>Menores.</b> Tratamos datos de menores únicamente con autorización de su representante legal y en su interés superior.</p>
+<p><b>Con quién los compartimos.</b> No vendemos tus datos. Los compartimos solo con quienes participan en prestar el servicio (guías, aseguradora, transporte, restaurantes y talleres) o cuando la ley lo exija.</p>
+<p><b>Tus derechos.</b> Puedes conocer, actualizar y rectificar tus datos; pedir prueba de la autorización; ser informado sobre su uso; revocar la autorización y solicitar su supresión cuando proceda; acceder gratuitamente a ellos; y presentar quejas ante la Superintendencia de Industria y Comercio. Escríbenos a ${MAIL}.</p>
+<p><b>Conservación.</b> Guardamos los datos el tiempo necesario para estas finalidades y para cumplir obligaciones legales.</p>`],
+cookies:['Política de cookies',`<p>Usamos cookies y almacenamiento local para que el sitio funcione y para entender cómo se usa.</p>
+<ul><li><b>Necesarias:</b> recuerdan tu decisión sobre cookies. No requieren consentimiento.</li><li><b>Analíticas (Google Analytics):</b> miden visitas y clics en los botones de reserva de forma agregada. Solo se activan si pulsas “Aceptar todas”.</li></ul>
+<p>Si eliges “Solo necesarias”, no cargamos Google Analytics. Puedes cambiar tu decisión borrando los datos del sitio en tu navegador; el aviso volverá a aparecer.</p>`],
+escnna:['Prevención de la explotación sexual de niños, niñas y adolescentes (ESCNNA)',`<p>En cumplimiento de la Ley 679 de 2001 y la Ley 1336 de 2009, Mot Mot Experiencias rechaza y denuncia cualquier forma de explotación sexual comercial de niños, niñas y adolescentes en el contexto de los viajes y el turismo.</p>
+<ul><li>No permitimos ni facilitamos estas conductas en ninguna de nuestras experiencias.</li><li>Exigimos este compromiso a guías, anfitriones y aliados.</li><li>Denunciamos ante las autoridades cualquier situación de la que tengamos conocimiento.</li></ul>
+<p>Si conoces un caso o tienes sospechas, denuncia a la Línea 141 del ICBF o a la Línea de emergencias 123. También puedes escribirnos a ${MAIL}.</p>`],
+sostenibilidad:['Turismo responsable',`<p>Promovemos caminatas responsables, conservación ambiental y turismo regenerativo en los territorios que recorremos. Te invitamos a:</p>
+<ul><li>Llevar de vuelta tus residuos y no dejar rastro.</li><li>Permanecer en los senderos y no extraer plantas, rocas ni objetos.</li><li>Respetar a las comunidades y pedir permiso antes de fotografiar a las personas.</li><li>Comprar y comer local: nuestras experiencias priorizan talleres, restaurantes y guías de la región.</li></ul>`]
+};
+function lg(k){$('#lt').textContent=LG[k][0];$('#ltx').innerHTML=LG[k][1];$('#lgm').classList.add('on');$('#lgm>div').scrollTop=0}
 
-function cerrarCookiesTemporal(){
-    document.getElementById("cookiesBox").classList.remove("show");
-    setTimeout(() => {
-        document.getElementById("cookiesContainer").style.display = "none";
-    }, 600);
-}
+/* Cookies */
+function ck(v){try{localStorage.setItem('motmot_cookies',v)}catch(e){}$('#ckb').classList.remove('show');if(v==='aceptadas')loadGA()}
+let pref=null;try{pref=localStorage.getItem('motmot_cookies')}catch(e){}
+if(pref==='aceptadas')loadGA();else if(!pref)setTimeout(()=>$('#ckb').classList.add('show'),1500);
 
-/* =========================
-   LÓGICA MODAL COMUNIDAD
-========================= */
+/* Datos estructurados para buscadores */
+(function(){const s=document.createElement('script');s.type='application/ld+json';s.textContent=JSON.stringify({'@context':'https://schema.org','@type':'ItemList',itemListElement:PR.map((p,k)=>({'@type':'ListItem',position:k+1,item:{'@type':'TouristTrip',name:p.n,description:p.d,touristType:p.t,provider:{'@type':'TravelAgency',name:'Mot Mot Experiencias'},offers:{'@type':'Offer',price:p.p,priceCurrency:'COP'}}}))});document.head.appendChild(s)})();
 
-function abrirComunidad(){
-    const modal = document.getElementById('modalComunidad');
-    modal.classList.add('active');
-}
-
-function cerrarComunidad(){
-    const modal = document.getElementById('modalComunidad');
-    modal.classList.remove('active');
-}
-
-/* =========================
-   LÓGICA MODAL LEGAL (NUEVA)
-========================= */
-
-function abrirModalLegal(tipo){
-    const modal = document.getElementById('modalLegal');
-    const titulo = document.getElementById('modalLegalTitulo');
-    const contenido = document.getElementById('modalLegalContenido');
-
-    // Cambiamos el texto dependiendo del botón que presionaste
-    if(tipo === 'terminos') {
-        titulo.innerText = 'Términos y Condiciones';
-        contenido.innerHTML = '<p>Aquí va la información detallada sobre los términos y condiciones de uso de nuestros servicios y comunidad. Al usar Mot Mot Experiencias, aceptas estas políticas que garantizan un ecosistema seguro para todos los caminantes.</p>';
-    } else if (tipo === 'datos') {
-        titulo.innerText = 'Tratamiento de Datos';
-        contenido.innerHTML = '<p>Conoce cómo protegemos, procesamos y manejamos tu información personal de acuerdo con la Ley 1581. Tu privacidad y seguridad son nuestra mayor prioridad en la plataforma.</p>';
-    } else if (tipo === 'cookies') {
-        titulo.innerText = 'Política de Cookies';
-        contenido.innerHTML = '<p>Utilizamos cookies para personalizar tu experiencia de navegación, recordar tus preferencias y conectar a nuestra comunidad. Aquí te explicamos exactamente qué datos recopilamos.</p>';
-    } else if (tipo === 'escnna') {
-        titulo.innerText = 'Prevención ESCNNA';
-        contenido.innerHTML = '<p>En Mot Mot Experiencias estamos profundamente comprometidos con la prevención de la Explotación Sexual Comercial de Niños, Niñas y Adolescentes (ESCNNA) en el contexto de los viajes, el senderismo y el turismo responsable.</p>';
-    }
-
-    modal.classList.add('active');
-}
-
-function cerrarModalLegal(){
-    const modal = document.getElementById('modalLegal');
-    modal.classList.remove('active');
-}
-
-// Cerrar cualquier modal tocando afuera de la caja (Actualizado para cubrir ambos)
-window.onclick = function(e){
-    const modalComunidad = document.getElementById('modalComunidad');
-    const modalLegal = document.getElementById('modalLegal');
-    
-    if(e.target === modalComunidad){
-        cerrarComunidad();
-    }
-    if(e.target === modalLegal) {
-        cerrarModalLegal();
-    }
-}
-
+addEventListener('hashchange',route);
+draw();route();
 </script>
-
 </body>
 </html>
