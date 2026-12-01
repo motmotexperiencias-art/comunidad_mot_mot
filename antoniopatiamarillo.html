@@ -1,620 +1,1345 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Antonio - Guía Turístico | Mot Mot Experiencias</title>
-    <!-- Fuentes y Códigos de Íconos -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
-    <style>
-        /* Variables de Colores EXACTAS del Logo Mot Mot */
-        :root {
-            --mot-orange: #E44D26; /* Naranja/Rojo del caminante y letras */
-            --mot-teal: #87C6C3;   /* Azul/Teal claro de las letras superiores */
-            --bg-light: #FAFAFA; 
-            --text-dark: #2C303A;
-            --text-light: #FFFFFF;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101820">
+<title>Antonio Becerra | Guía de Senderismo y Consultoría Normativa</title>
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Montserrat', sans-serif;
-        }
+<link rel="icon" href="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/cropped-logo-foto-de-perfil-instagram-1.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-        body {
-            background-color: var(--bg-light);
-            color: var(--text-dark);
-            line-height: 1.6;
-            scroll-behavior: smooth;
-            overflow-x: hidden;
-        }
+<style>
+:root{
+  --o:#E65127;
+  --ob:#D2441C;
+  --o2:#FF7952;
+  --t:#80C4C8;
+  --td:#256F76;
+  --tl:#DDEFF0;
+  --d:#101820;
+  --cr:#F4F1EA;
+  --mu:#5d6a72;
+  --ln:#E5E1D8;
+  --white:#fff;
+  --hero-photo:url("https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/12/img_20260625_095404.jpg");
+}
 
-        /* --- BOTÓN DE IDIOMA (ES / EN) --- */
-        .lang-switch {
-            position: fixed;
-            top: 20px;
-            right: 20px;
-            z-index: 1000;
-            background: rgba(255, 255, 255, 0.9);
-            padding: 5px 10px;
-            border-radius: 30px;
-            display: flex;
-            align-items: center;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-            cursor: pointer;
-            backdrop-filter: blur(5px);
-        }
+*{box-sizing:border-box;margin:0;padding:0}
 
-        .lang-btn {
-            background: none;
-            border: none;
-            padding: 5px 15px;
-            font-weight: 600;
-            color: var(--text-dark);
-            cursor: pointer;
-            border-radius: 20px;
-            transition: 0.3s;
-        }
+html{scroll-behavior:smooth}
 
-        .lang-btn.active {
-            background: var(--mot-orange);
-            color: var(--text-light);
-        }
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--cr);
+  color:var(--d);
+  line-height:1.6;
+  overflow-x:hidden;
+}
 
-        /* --- SECCIÓN PRINCIPAL (HERO) CON EFECTO PARALLAX --- */
-        .hero {
-            background: linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.7)), 
-                        url('https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/whatsapp-image-2025-10-31-at-10.54.47-am-1.jpeg') center/cover fixed;
-            color: var(--text-light);
-            text-align: center;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            padding: 80px 20px;
-            position: relative;
-        }
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,h4{font-family:'Manrope',sans-serif}
+:focus-visible{outline:3px solid var(--t);outline-offset:3px}
 
-        .mot-mot-badge {
-            background-color: var(--mot-teal);
-            color: #111;
-            padding: 8px 25px;
-            border-radius: 30px;
-            font-weight: 800;
-            font-size: 0.9rem;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 30px;
-            box-shadow: 0 4px 15px rgba(135, 198, 195, 0.5);
-            animation: fadeInDown 1s ease;
-        }
+.w{
+  max-width:1100px;
+  margin:0 auto;
+  padding:0 20px;
+}
 
-        /* ANIMACIÓN "MASS COOL" DE LA FOTO DE PERFIL */
-        .profile-wrapper {
-            position: relative;
-            margin-bottom: 30px;
-        }
+/* =====================================================
+   BOTONES
+===================================================== */
 
-        .profile-img {
-            width: 260px;
-            height: 260px;
-            object-fit: cover;
-            box-shadow: 0 0 0 5px var(--mot-orange), 0 0 0 10px var(--mot-teal), 0 15px 35px rgba(0,0,0,0.5);
-            animation: morph 8s ease-in-out infinite, float 6s ease-in-out infinite;
-        }
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  min-height:48px;
+  padding:0 22px;
+  border-radius:10px;
+  border:0;
+  background:var(--ob);
+  color:#fff;
+  font-weight:700;
+  font-size:.9rem;
+  text-align:center;
+  transition:all .25s ease;
+}
 
-        @keyframes morph {
-            0% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
-            50% { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
-            100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
-        }
+.btn:hover{
+  background:#B93A16;
+  transform:translateY(-2px);
+}
 
-        @keyframes float {
-            0% { transform: translateY(0px); }
-            50% { transform: translateY(-15px); }
-            100% { transform: translateY(0px); }
-        }
+.btn.dk{
+  background:var(--d);
+  color:#fff;
+}
 
-        @keyframes fadeInDown {
-            from { opacity: 0; transform: translateY(-20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
+.btn.dk:hover{background:var(--ob)}
 
-        .hero h1 {
-            font-size: 3.5rem;
-            font-weight: 800;
-            margin-bottom: 10px;
-            text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
-        }
+.btn.ol{
+  background:transparent;
+  border:1px solid rgba(255,255,255,.7);
+  color:#fff;
+}
 
-        .hero h2 {
-            font-size: 1.3rem;
-            font-weight: 400;
-            color: var(--mot-teal);
-            margin-bottom: 25px;
-            text-shadow: 1px 1px 5px rgba(0,0,0,0.8);
-        }
+.btn.ol:hover{
+  background:rgba(255,255,255,.12);
+}
 
-        /* --- CONTENEDORES Y GRILLAS --- */
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 80px 20px;
-        }
+/* =====================================================
+   HERO — PRESENTACIÓN PROFESIONAL
+===================================================== */
 
-        .grid-2 {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 50px;
-            align-items: center;
-        }
+.hero{
+  position:relative;
+  min-height:760px;
+  background:var(--cr);
+  color:var(--d);
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+}
 
-        .grid-3 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-            margin-top: 50px;
-        }
+/* Navegación */
 
-        /* --- TÍTULOS DE SECCIÓN --- */
-        .section-title {
-            text-align: center;
-            font-size: 2.5rem;
-            font-weight: 800;
-            color: var(--text-dark);
-            margin-bottom: 50px;
-            position: relative;
-        }
+.tb{
+  position:relative;
+  z-index:10;
+  width:100%;
+  padding:18px 5%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+  border-bottom:1px solid rgba(16,24,32,.08);
+}
 
-        .section-title::after {
-            content: '';
-            display: block;
-            width: 80px;
-            height: 5px;
-            background-color: var(--mot-orange);
-            margin: 15px auto 0;
-            border-radius: 5px;
-        }
+.br{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  font-size:.8rem;
+  font-weight:800;
+  letter-spacing:.7px;
+  min-width:0;
+}
 
-        /* --- IMAGEN EN "SOBRE MÍ" --- */
-        .about-image {
-            width: 100%;
-            height: auto;
-            border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-            margin-top: 20px;
-            border: 3px solid var(--mot-teal);
-        }
+.br img{
+  height:48px;
+  width:auto;
+  object-fit:contain;
+}
 
-        /* --- TARJETAS DE SERVICIOS --- */
-        .card {
-            background: #FFFFFF;
-            padding: 40px 30px;
-            border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
-            text-align: center;
-            transition: transform 0.4s ease, box-shadow 0.4s ease;
-            position: relative;
-            overflow: hidden;
-            border: 1px solid #EEE;
-        }
+.br span{
+  white-space:nowrap;
+}
 
-        .card::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; width: 100%; height: 5px;
-            background: var(--mot-teal);
-            transition: height 0.3s ease;
-        }
+.tb-right{
+  display:flex;
+  align-items:center;
+  gap:26px;
+}
 
-        .card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 20px 40px rgba(135, 198, 195, 0.2);
-        }
+.tb nav{
+  display:flex;
+  gap:25px;
+  font-size:.85rem;
+  font-weight:700;
+}
 
-        .card:hover::before {
-            height: 100%;
-            opacity: 0.05;
-        }
+.tb nav a{
+  position:relative;
+  transition:color .2s;
+}
 
-        .card i {
-            font-size: 3.5rem;
-            color: var(--mot-orange);
-            margin-bottom: 25px;
-            transition: transform 0.3s;
-        }
+.tb nav a:hover{color:var(--ob)}
 
-        .card:hover i {
-            transform: scale(1.1) rotate(5deg);
-        }
+.tb nav a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:-5px;
+  width:0;
+  height:2px;
+  background:var(--o);
+  transition:width .25s;
+}
 
-        .card h3 {
-            margin-bottom: 15px;
-            font-size: 1.4rem;
-            font-weight: 800;
-        }
+.tb nav a:hover::after{width:100%}
 
-        /* --- GALERÍA DE RUTAS CON MOVIMIENTO SUAVE --- */
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 25px;
-            margin-top: 40px;
-        }
+/* Idiomas */
 
-        .gallery-item {
-            overflow: hidden;
-            border-radius: 15px;
-            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
-            position: relative;
-            /* Efecto de "respiración" suave */
-            animation: softFloat 6s ease-in-out infinite;
-        }
+.lang{
+  display:inline-flex;
+  background:#E9E5DC;
+  border:1px solid #D9D4CA;
+  border-radius:999px;
+  padding:3px;
+}
 
-        /* Desfasamos las animaciones para que no se muevan todas al mismo tiempo */
-        .gallery-item:nth-child(2n) { animation-delay: 1.5s; animation-duration: 7s; }
-        .gallery-item:nth-child(3n) { animation-delay: 3s; animation-duration: 5s; }
+.lang button{
+  border:0;
+  background:transparent;
+  color:var(--d);
+  font-size:.75rem;
+  font-weight:800;
+  padding:6px 11px;
+  border-radius:999px;
+}
 
-        .gallery-img {
-            width: 100%;
-            height: 300px;
-            object-fit: cover;
-            object-position: center;
-            transition: transform 0.8s ease;
-            display: block;
-        }
+.lang button.on{
+  background:var(--ob);
+  color:#fff;
+}
 
-        .gallery-item:hover .gallery-img {
-            transform: scale(1.15); /* Zoom interno elegante */
-        }
+/* Contenido principal del hero */
 
-        @keyframes softFloat {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-8px); }
-        }
+.hero-main{
+  width:100%;
+  max-width:1200px;
+  margin:auto;
+  padding:65px 35px 75px;
+  display:grid;
+  grid-template-columns:1fr 1.05fr;
+  gap:55px;
+  align-items:center;
+}
 
-        /* --- SECCIÓN CERTIFICACIONES (WAFA) --- */
-        .certifications {
-            background: linear-gradient(rgba(28, 48, 47, 0.85), rgba(28, 48, 47, 0.95)), 
-                        url('https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/img-20241017-wa0009-1.jpg') center/cover fixed;
-            color: var(--text-light);
-            padding: 100px 20px;
-        }
+/* Columna izquierda */
 
-        .certifications .section-title {
-            color: var(--text-light);
-        }
+.hero-copy{
+  position:relative;
+  z-index:2;
+  padding:10px 0;
+}
 
-        .certifications .section-title::after {
-            background-color: var(--mot-teal);
-        }
+.hero-kicker{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:var(--td);
+  font-size:.78rem;
+  font-weight:800;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+  margin-bottom:25px;
+}
 
-        .cert-list {
-            list-style: none;
-            max-width: 800px;
-            margin: 0 auto;
-        }
+.hero-kicker::before{
+  content:"";
+  width:35px;
+  height:3px;
+  background:var(--o);
+  display:block;
+}
 
-        .cert-list li {
-            margin-bottom: 25px;
-            font-size: 1.15rem;
-            display: flex;
-            align-items: center;
-            background: rgba(255, 255, 255, 0.08);
-            padding: 25px;
-            border-radius: 15px;
-            border-left: 5px solid var(--mot-orange);
-            backdrop-filter: blur(10px);
-            transition: transform 0.3s;
-        }
+.hero h1{
+  font-family:'Manrope',sans-serif;
+  font-size:clamp(2.8rem,5.3vw,5rem);
+  line-height:1.04;
+  letter-spacing:-2.8px;
+  font-weight:800;
+  max-width:620px;
+  margin-bottom:25px;
+}
 
-        .cert-list li:hover {
-            transform: translateX(10px);
-            background: rgba(255, 255, 255, 0.15);
-        }
+.hero h1 em{
+  color:var(--ob);
+  font-style:normal;
+  display:block;
+}
 
-        .cert-list li i {
-            color: var(--mot-teal);
-            margin-right: 25px;
-            font-size: 2.2rem;
-            min-width: 40px;
-            text-align: center;
-        }
+.hero-description{
+  max-width:530px;
+  color:#53616A;
+  font-size:1.02rem;
+  line-height:1.8;
+  margin-bottom:30px;
+}
 
-        /* --- BOTONES CTA --- */
-        .cta-btn {
-            display: inline-block;
-            background-color: var(--mot-orange);
-            color: var(--text-light);
-            padding: 18px 40px;
-            border-radius: 40px;
-            text-decoration: none;
-            font-weight: 800;
-            font-size: 1.1rem;
-            margin-top: 20px;
-            transition: all 0.3s ease;
-            box-shadow: 0 5px 20px rgba(228, 77, 38, 0.4);
-        }
+/* Identificación profesional */
 
-        .cta-btn:hover {
-            background-color: #C33B1A;
-            transform: translateY(-3px);
-            box-shadow: 0 8px 25px rgba(228, 77, 38, 0.6);
-        }
+.hero-identity{
+  display:flex;
+  align-items:center;
+  gap:13px;
+  margin-bottom:30px;
+}
 
-        .btn-teal {
-            background-color: var(--mot-teal);
-            color: #111;
-            box-shadow: 0 5px 20px rgba(135, 198, 195, 0.4);
-        }
+.identity-line{
+  width:4px;
+  height:43px;
+  background:var(--o);
+  border-radius:5px;
+}
 
-        .btn-teal:hover {
-            background-color: #6EB5B2;
-            box-shadow: 0 8px 25px rgba(135, 198, 195, 0.6);
-        }
+.identity-text strong{
+  display:block;
+  font-family:'Manrope',sans-serif;
+  font-size:1rem;
+  font-weight:800;
+}
 
-        /* --- PIE DE PÁGINA --- */
-        footer {
-            text-align: center;
-            padding: 40px;
-            background-color: #111;
-            color: #777;
-            font-size: 0.9rem;
-        }
+.identity-text span{
+  display:block;
+  font-size:.78rem;
+  color:var(--mu);
+  margin-top:2px;
+}
 
-        /* --- RESPONSIVIDAD --- */
-        @media (max-width: 768px) {
-            .grid-2 { grid-template-columns: 1fr; gap: 30px; }
-            .hero h1 { font-size: 2.5rem; }
-            .cert-list li { flex-direction: column; text-align: center; }
-            .cert-list li i { margin-right: 0; margin-bottom: 15px; }
-            .cta-btn { display: block; margin: 15px auto; width: 100%; max-width: 300px; }
-            .profile-img { width: 220px; height: 220px; }
-        }
-    </style>
+/* Dos líneas profesionales */
+
+.hero-roles{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  max-width:550px;
+  margin-bottom:30px;
+}
+
+.hero-role{
+  background:#fff;
+  border:1px solid var(--ln);
+  border-radius:12px;
+  padding:15px 15px 16px;
+  min-height:108px;
+  transition:all .25s ease;
+}
+
+.hero-role:hover{
+  transform:translateY(-4px);
+  border-color:var(--o);
+  box-shadow:0 12px 25px rgba(16,24,32,.07);
+}
+
+.hero-role i{
+  color:var(--ob);
+  font-size:1.15rem;
+  margin-bottom:9px;
+  display:block;
+}
+
+.hero-role strong{
+  display:block;
+  font-family:'Manrope',sans-serif;
+  font-size:.9rem;
+  line-height:1.3;
+}
+
+.hero-role span{
+  display:block;
+  color:var(--mu);
+  font-size:.75rem;
+  margin-top:5px;
+}
+
+.hero-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+/* Columna derecha: fotografía */
+
+.hero-visual{
+  position:relative;
+  width:100%;
+  aspect-ratio:4/3;
+  min-height:0;
+  isolation:isolate;
+}
+
+.hero-photo-frame{
+  position:absolute;
+  inset:0 0 25px 25px;
+  border-radius:5px 28px 5px 28px;
+  overflow:hidden;
+  background:#D8D1C4;
+  box-shadow:0 25px 55px rgba(16,24,32,.16);
+}
+
+.hero-photo-frame::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    0deg,
+    rgba(8,19,24,.32),
+    transparent 40%
+  );
+  pointer-events:none;
+}
+
+.hero-photo{
+  width:100%;
+  height:100%;
+  display:block;
+  object-fit:cover;
+  object-position:center center;
+  transition:transform .7s ease;
+}
+
+.hero-photo-frame:hover .hero-photo{
+  transform:scale(1.035);
+}
+
+/* Elementos gráficos de la fotografía */
+
+.photo-label{
+  position:absolute;
+  z-index:2;
+  left:25px;
+  bottom:47px;
+  color:#fff;
+}
+
+.photo-label span{
+  display:block;
+  font-size:.7rem;
+  font-weight:800;
+  letter-spacing:2px;
+  margin-bottom:6px;
+}
+
+.photo-label strong{
+  display:block;
+  font-family:'Manrope',sans-serif;
+  font-size:1.25rem;
+  line-height:1.2;
+}
+
+/* Sello */
+
+.hero-stamp{
+  position:absolute;
+  z-index:3;
+  top:-20px;
+  right:-15px;
+  width:105px;
+  height:105px;
+  border-radius:50%;
+  background:var(--ob);
+  color:#fff;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  box-shadow:0 12px 25px rgba(210,68,28,.25);
+  transform:rotate(8deg);
+}
+
+.hero-stamp strong{
+  font-family:'Manrope',sans-serif;
+  font-size:1.7rem;
+  line-height:1;
+}
+
+.hero-stamp span{
+  font-size:.57rem;
+  font-weight:800;
+  letter-spacing:1px;
+  margin-top:5px;
+}
+
+/* Nota inferior */
+
+.hero-note{
+  position:absolute;
+  z-index:4;
+  bottom:0;
+  left:0;
+  background:var(--d);
+  color:#fff;
+  padding:17px 22px;
+  min-width:220px;
+  border-left:4px solid var(--t);
+  box-shadow:0 12px 25px rgba(16,24,32,.14);
+}
+
+.hero-note span{
+  display:block;
+  color:var(--t);
+  font-size:.65rem;
+  font-weight:800;
+  letter-spacing:1.5px;
+  margin-bottom:4px;
+}
+
+.hero-note strong{
+  display:block;
+  font-family:'Manrope',sans-serif;
+  font-size:.88rem;
+}
+
+/* =====================================================
+   FRANJA DE RESPALDO
+===================================================== */
+
+.tr{
+  background:var(--d);
+  color:#fff;
+  padding:17px 5%;
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px 34px;
+  font-size:.82rem;
+  font-weight:600;
+  border-top:1px solid rgba(255,255,255,.08);
+}
+
+.tr span::before{
+  content:"✓ ";
+  color:var(--t);
+}
+
+/* =====================================================
+   SECCIONES GENERALES
+===================================================== */
+
+.sec{padding:68px 0}
+
+.sh{
+  font-size:clamp(1.8rem,4vw,2.75rem);
+  line-height:1.15;
+  letter-spacing:-1px;
+  font-weight:800;
+}
+
+.sd{
+  color:var(--mu);
+  max-width:720px;
+  margin-top:10px;
+}
+
+/* Perfil */
+
+.grid-2{
+  display:grid;
+  gap:36px;
+  align-items:center;
+  margin-top:28px;
+}
+
+@media(min-width:850px){
+  .grid-2{grid-template-columns:1.05fr .95fr}
+}
+
+.profile-card{
+  background:#fff;
+  border:1px solid var(--ln);
+  border-radius:16px;
+  overflow:hidden;
+}
+
+.profile-card img{
+  width:100%;
+  height:320px;
+  object-fit:cover;
+  object-position:center top;
+  display:block;
+}
+
+.profile-card .pc-b{padding:20px}
+
+.profile-card .pc-b b{
+  display:block;
+  font-family:'Manrope',sans-serif;
+  font-size:1.15rem;
+}
+
+.profile-card .pc-b span{
+  color:var(--td);
+  font-size:.82rem;
+  font-weight:700;
+}
+
+/* Tarjetas */
+
+.cards-3{
+  display:grid;
+  gap:20px;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  margin-top:28px;
+}
+
+@media(max-width:900px){
+  .cards-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+@media(max-width:640px){
+  .cards-3{grid-template-columns:1fr}
+}
+
+.card{
+  background:#fff;
+  border:1px solid var(--ln);
+  border-radius:16px;
+  padding:24px;
+  display:flex;
+  flex-direction:column;
+}
+
+.card i{
+  color:var(--td);
+  font-size:1.4rem;
+  margin-bottom:12px;
+}
+
+.card h3{
+  font-size:1.15rem;
+  margin-bottom:8px;
+}
+
+.card p{
+  color:var(--mu);
+  font-size:.92rem;
+}
+
+/* Galería */
+
+.gal{
+  display:grid;
+  gap:14px;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  margin-top:28px;
+}
+
+@media(max-width:700px){
+  .gal{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+.gal img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+  border-radius:12px;
+  display:block;
+}
+
+@media(max-width:700px){
+  .gal img{height:150px}
+}
+
+/* =====================================================
+   NORMATIVA Y AUDITORÍA
+===================================================== */
+
+.st{
+  background:var(--d);
+  color:#fff;
+  padding:72px 0;
+}
+
+.st .sd{color:#B9C5C7}
+
+.st .card{
+  background:rgba(255,255,255,.04);
+  border-color:rgba(255,255,255,.12);
+  color:#fff;
+}
+
+.st .card i{color:var(--t)}
+.st .card p{color:#B9C5C7}
+
+.pt{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+  margin-top:28px;
+}
+
+@media(max-width:760px){
+  .pt{grid-template-columns:1fr}
+}
+
+.pt div{
+  border-left:3px solid var(--t);
+  padding-left:14px;
+  font-size:.86rem;
+  color:#B9C5C7;
+}
+
+.pt b{
+  display:block;
+  font-size:.98rem;
+  color:#fff;
+  margin-bottom:4px;
+}
+
+/* =====================================================
+   CONTACTO
+===================================================== */
+
+.cm{
+  background:var(--tl);
+  padding:56px 0;
+}
+
+.cm .w{
+  display:flex;
+  flex-wrap:wrap;
+  gap:22px;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.cm p{
+  color:#3b5558;
+  max-width:640px;
+  margin-top:8px;
+}
+
+@media(max-width:640px){
+  .cm .btn{width:100%}
+}
+
+/* Footer */
+
+footer{
+  background:#0B1218;
+  color:#839096;
+  padding:32px 0;
+  text-align:center;
+  font-size:.8rem;
+}
+
+/* =====================================================
+   RESPONSIVE — TABLET
+===================================================== */
+
+@media(max-width:950px){
+  .hero-main{
+    gap:35px;
+    padding:55px 28px 65px;
+  }
+
+  .hero h1{
+    font-size:clamp(2.5rem,5vw,3.8rem);
+  }
+
+  .hero-roles{grid-template-columns:1fr}
+
+  .hero-role{min-height:auto}
+}
+
+/* =====================================================
+   RESPONSIVE — MÓVIL
+===================================================== */
+
+@media(max-width:700px){
+
+  .hero{min-height:0}
+
+  .tb{
+    padding:12px 16px;
+    flex-wrap:wrap;
+  }
+
+  .br img{height:40px}
+  .br span{display:none}
+  .tb-right{gap:10px}
+  .tb nav{display:none}
+
+  .hero-main{
+    display:flex;
+    flex-direction:column-reverse;
+    align-items:stretch;
+    gap:35px;
+    padding:35px 20px 45px;
+  }
+
+  .hero-visual{
+    width:100%;
+    aspect-ratio:4/3;
+    min-height:0;
+    margin:0 auto;
+  }
+
+  .hero-photo-frame{
+    inset:0 0 20px 12px;
+    border-radius:5px 22px 5px 22px;
+  }
+
+  .hero-stamp{
+    width:78px;
+    height:78px;
+    right:-5px;
+    top:-12px;
+  }
+
+  .hero-stamp strong{font-size:1.35rem}
+  .hero-stamp span{font-size:.48rem}
+
+  .hero-note{
+    padding:12px 16px;
+    min-width:190px;
+    bottom:0;
+  }
+
+  .hero-note strong{font-size:.8rem}
+
+  .photo-label{
+    left:18px;
+    bottom:37px;
+  }
+
+  .photo-label strong{font-size:1rem}
+
+  .hero-copy{padding:0}
+
+  .hero-kicker{
+    font-size:.68rem;
+    margin-bottom:17px;
+  }
+
+  .hero h1{
+    font-size:2.65rem;
+    letter-spacing:-1.6px;
+    margin-bottom:18px;
+  }
+
+  .hero-description{
+    font-size:.94rem;
+    margin-bottom:23px;
+  }
+
+  .hero-identity{margin-bottom:23px}
+
+  .hero-roles{
+    grid-template-columns:1fr 1fr;
+    gap:9px;
+    margin-bottom:23px;
+  }
+
+  .hero-role{padding:13px 11px}
+
+  .hero-role strong{font-size:.82rem}
+  .hero-role span{font-size:.69rem}
+
+  .hero-actions{
+    display:grid;
+    grid-template-columns:1fr;
+  }
+
+  .hero-actions .btn{width:100%}
+
+  .tr{
+    justify-content:flex-start;
+    padding:17px 22px;
+    gap:10px 20px;
+    font-size:.76rem;
+  }
+
+  .sec{padding:52px 0}
+  .st{padding:55px 0}
+}
+
+/* Móviles pequeños */
+
+@media(max-width:380px){
+  .hero h1{font-size:2.25rem}
+  .hero-roles{grid-template-columns:1fr}
+  .hero-main{padding-left:16px;padding-right:16px}
+}
+</style>
 </head>
+
 <body>
 
-    <!-- Selector de Idiomas -->
-    <div class="lang-switch">
-        <button class="lang-btn active" onclick="setLanguage('es')">ES</button>
-        <button class="lang-btn" onclick="setLanguage('en')">EN</button>
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<header class="hero" id="inicio">
+
+  <div class="tb">
+
+    <a class="br" href="#inicio" aria-label="Mot Mot Experiencias, inicio">
+      <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/cropped-logo-foto-de-perfil-instagram-1.png" alt="Mot Mot">
+      <span>Antonio Becerra · Santander</span>
+    </a>
+
+    <div class="tb-right">
+
+      <nav>
+        <a href="#senderismo" id="n1">Senderismo</a>
+        <a href="#normativa" id="n2">Normativa y Auditoría</a>
+        <a href="#contacto" id="n3">Contacto</a>
+      </nav>
+
+      <div class="lang" aria-label="Idioma">
+        <button class="on" onclick="setLang('es')">ES</button>
+        <button onclick="setLang('en')">EN</button>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="hero-main">
+
+    <!-- PRESENTACIÓN -->
+
+    <div class="hero-copy">
+
+      <div class="hero-kicker" id="h-eye">
+        Barichara · Destino Chicamocha · Mot Mot Experiencias
+      </div>
+
+      <h1 id="h-title">
+        Sendero en campo,
+        <em>rigor en la norma.</em>
+      </h1>
+
+      <p class="hero-description" id="h-desc">
+        Guía local enfocado en senderismo por Barichara y el Cañón del Chicamocha, y consultor junto a un equipo auditor para preparar prestadores en documentación y evaluación normativa.
+      </p>
+
+      <div class="hero-identity">
+        <div class="identity-line"></div>
+        <div class="identity-text">
+          <strong>Antonio Becerra</strong>
+          <span id="identity-sub">Guía local · Consultor en normativa turística</span>
+        </div>
+      </div>
+
+      <div class="hero-roles">
+
+        <div class="hero-role">
+          <i class="fa-solid fa-person-hiking"></i>
+          <strong id="role1-title">Guianza y territorio</strong>
+          <span id="role1-desc">Senderismo y experiencias en Santander</span>
+        </div>
+
+        <div class="hero-role">
+          <i class="fa-solid fa-clipboard-check"></i>
+          <strong id="role2-title">Normativa y auditoría</strong>
+          <span id="role2-desc">Documentación y evaluación para prestadores</span>
+        </div>
+
+      </div>
+
+      <div class="hero-actions">
+        <a href="#senderismo" class="btn" id="b1">
+          <i class="fa-solid fa-person-walking"></i>
+          Senderismo en Chicamocha
+        </a>
+
+        <a href="#normativa" class="btn dk" id="b2">
+          <i class="fa-solid fa-file-circle-check"></i>
+          Servicios para prestadores
+        </a>
+      </div>
+
     </div>
 
-    <!-- Inicio / Portada (Primer Fondo) -->
-    <header class="hero">
-        <div class="mot-mot-badge" id="badge-text">Espacio Mot Mot</div>
-        
-        <div class="profile-wrapper">
-            <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/img-20250319-wa0361.jpg" alt="Antonio - Guía Turístico" class="profile-img">
+    <!-- FOTOGRAFÍA -->
+
+    <div class="hero-visual">
+
+      <div class="hero-photo-frame">
+        <img
+          class="hero-photo"
+          src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/12/img_20260625_095404.jpg"
+          alt="Antonio Becerra observando el paisaje y el territorio de Santander"
+        >
+
+        <div class="photo-label">
+          <span id="photo-kicker">SANTANDER · COLOMBIA</span>
+          <strong id="photo-title">Conocer el territorio<br>desde el camino.</strong>
         </div>
-        
-        <h1 id="hero-title">Hola, soy Antonio</h1>
-        <h2 id="hero-subtitle">Guía Turístico Profesional | Barichara y Cañón del Chicamocha</h2>
-        <p id="hero-desc" style="max-width: 650px; margin: 0 auto 30px; font-size: 1.1rem;">
-            Explora la majestuosidad de Santander con la pasión de un local y los más altos estándares de seguridad en la naturaleza.
-        </p>
-        <a href="#contacto" class="cta-btn" id="btn-book">Reserva tu aventura</a>
-    </header>
+      </div>
 
-    <!-- Sección Sobre Mí (Con Foto Integrada) -->
-    <section class="container">
-        <h2 class="section-title" id="about-title">Nativo de la Tierra Amarilla</h2>
-        <div class="grid-2">
-            <div>
-                <p id="about-p1">Nacer y crecer en <strong>Barichara</strong> me dio una conexión profunda con sus caminos de herradura y la inmensidad del Cañón del Chicamocha. Para mí, el turismo no es solo un recorrido, es una inmersión en nuestra cultura, historia y geografía.</p>
-                <br>
-                <p id="about-p2">A través de <strong>Mot Mot</strong>, he diseñado este espacio para ofrecerte una experiencia genuina. Te guiaré por senderos que conozco como la palma de mi mano, siempre asegurando que tu única preocupación sea disfrutar del paisaje.</p>
-                
-                <!-- NUEVA FOTO: Integrada a la información sobre ti -->
-                <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/img-20241017-wa0008.jpg" alt="Rutas Barichara" class="about-image">
-            </div>
-            <div class="card" style="border: 2px dashed var(--mot-teal);">
-                <i class="fa-solid fa-map-location-dot"></i>
-                <h3 id="routes-title">Mis Rutas Especialidad</h3>
-                <p id="routes-desc">Pueblo Patrimonial de Barichara, Caminos Reales y Senderismo en la profundidad del Cañón del Chicamocha.</p>
-            </div>
-        </div>
-    </section>
+      <div class="hero-stamp">
+        <strong>AB</strong>
+        <span>CAMPO<br>Y CRITERIO</span>
+      </div>
 
-    <!-- Galería de Rutas (Nueva Sección con Movimiento) -->
-    <section style="background-color: #EFEFEF; padding-top: 1px;">
-        <div class="container">
-            <h2 class="section-title" id="gallery-title">Nuestras Rutas en Imágenes</h2>
-            <div class="gallery-grid">
-                <!-- Foto 1 -->
-                <div class="gallery-item">
-                    <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/gemini_generated_image_74rrn774rrn774rr.png" alt="Ruta 1" class="gallery-img">
-                </div>
-                <!-- Foto 2 -->
-                <div class="gallery-item">
-                    <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/whatsapp-image-2025-10-31-at-11.09.04-am-1.jpeg" alt="Ruta 2" class="gallery-img">
-                </div>
-                <!-- Foto 3 (Wikiloc) -->
-                <div class="gallery-item">
-                    <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/screenshot_20240902-143028_wikiloc.jpg" alt="Ruta en Wikiloc" class="gallery-img">
-                </div>
-                <!-- Foto 4 -->
-                <div class="gallery-item">
-                    <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/whatsapp-image-2025-10-31-at-11.09.08-am-1.jpeg" alt="Ruta 4" class="gallery-img">
-                </div>
-                <!-- Foto 5 -->
-                <div class="gallery-item">
-                    <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/whatsapp-image-2025-10-31-at-11.09.07-am.jpeg" alt="Ruta 5" class="gallery-img">
-                </div>
-                <!-- Foto 6 -->
-                <div class="gallery-item">
-                    <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/whatsapp-image-2025-11-04-at-3.12.53-pm.jpeg" alt="Ruta 6" class="gallery-img">
-                </div>
-            </div>
-        </div>
-    </section>
+      <div class="hero-note">
+        <span id="note-kicker">DOS CAMPOS DE TRABAJO</span>
+        <strong id="note-title">Territorio · Seguridad · Gestión</strong>
+      </div>
 
-    <!-- Sección de Experiencia Turística -->
-    <section style="background-color: var(--bg-light); border-top: 1px solid #EEE;">
-        <div class="container">
-            <h2 class="section-title" id="exp-title">Experiencia Turística</h2>
-            <div class="grid-3">
-                <div class="card">
-                    <i class="fa-solid fa-compass-drafting"></i>
-                    <h3 id="srv1-title">Diseño de Paquetes</h3>
-                    <p id="srv1-desc">Creación de itinerarios a la medida, combinando aventura, cultura y descanso según el perfil de cada visitante.</p>
-                </div>
-                <div class="card">
-                    <i class="fa-solid fa-circle-info"></i>
-                    <h3 id="srv2-title">Información Turística</h3>
-                    <p id="srv2-desc">Asesoramiento completo sobre logística, cultura local y gastronomía para planificar tu estadía perfecta.</p>
-                </div>
-                <div class="card">
-                    <i class="fa-solid fa-people-group"></i>
-                    <h3 id="srv3-title">Manejo de Grupos</h3>
-                    <p id="srv3-desc">Liderazgo efectivo garantizando dinámicas seguras y una transmisión clara del patrimonio de la región.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+    </div>
 
-    <!-- Sección de Certificaciones (SEGUNDO FONDO PARALLAX) -->
-    <section class="certifications">
-        <div class="container" style="padding: 0;">
-            <h2 class="section-title" id="wafa-title" style="color: white;">Seguridad y Rescate</h2>
-            <p id="wafa-desc" style="text-align: center; max-width: 750px; margin: 0 auto 50px; font-size: 1.15rem; color: #EEE;">
-                Tu integridad es lo primero. Mi formación me permite actuar de manera efectiva en entornos agrestes y de difícil acceso en Santander.
-            </p>
-            
-            <ul class="cert-list">
-                <li>
-                    <i class="fa-solid fa-kit-medical"></i> 
-                    <div>
-                        <strong id="cert1-title">Certificación WAFA</strong><br>
-                        <span id="cert1-desc">Wilderness Advanced First Aid (Primeros Auxilios Avanzados en Áreas Remotas).</span>
-                    </div>
-                </li>
-                <li>
-                    <i class="fa-solid fa-mountain-sun"></i> 
-                    <div>
-                        <strong id="cert2-title">Rescate en la Naturaleza</strong><br>
-                        <span id="cert2-desc">Entrenamiento constante para extracción y emergencias en terrenos complejos del Chicamocha.</span>
-                    </div>
-                </li>
-                <li>
-                    <i class="fa-solid fa-clipboard-check"></i> 
-                    <div>
-                        <strong id="cert3-title">Gestión Integral del Riesgo</strong><br>
-                        <span id="cert3-desc">Evaluación previa de cada ruta y estricto cumplimiento de protocolos de seguridad.</span>
-                    </div>
-                </li>
-            </ul>
-        </div>
-    </section>
+  </div>
 
-    <!-- Sección de Contacto -->
-    <section class="container" id="contacto" style="text-align: center;">
-        <h2 class="section-title" id="contact-title">¡Vamos a explorar!</h2>
-        <p id="contact-desc" style="margin-bottom: 40px; font-size: 1.15rem; max-width: 600px; margin-left: auto; margin-right: auto;">
-            ¿Dudas sobre una ruta o quieres armar un paquete a tu medida? Escríbeme y empecemos a planear tu próxima aventura.
-        </p>
-        
-        <a href="https://wa.me/573132501446" class="cta-btn"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
-        <a href="mailto:tu-antonio@motmotexperiencias.com" class="cta-btn btn-teal" style="margin-left: 15px;"><i class="fa-regular fa-envelope"></i> Correo</a>
-    </section>
+</header>
 
-    <!-- Pie de página -->
-    <footer>
-        <p>&copy; 2026 Antonio | Mot Mot Experiencias. <span id="footer-text">Todos los derechos reservados.</span></p>
-    </footer>
+<!-- =====================================================
+     FRANJA DE RESPALDO
+===================================================== -->
 
-    <!-- LOGICA DE TRADUCCIÓN (JavaScript) -->
-    <script>
-        const translations = {
-            "es": {
-                "badge-text": "Espacio Mot Mot",
-                "hero-title": "Hola, soy Antonio",
-                "hero-subtitle": "Guía Turístico Profesional | Barichara y Cañón del Chicamocha",
-                "hero-desc": "Explora la majestuosidad de Santander con la pasión de un local y los más altos estándares de seguridad en la naturaleza.",
-                "btn-book": "Reserva tu aventura",
-                "about-title": "Nativo de la Tierra Amarilla",
-                "about-p1": "Nacer y crecer en <strong>Barichara</strong> me dio una conexión profunda con sus caminos de herradura y la inmensidad del Cañón del Chicamocha. Para mí, el turismo no es solo un recorrido, es una inmersión en nuestra cultura, historia y geografía.",
-                "about-p2": "A través de <strong>Mot Mot</strong>, he diseñado este espacio para ofrecerte una experiencia genuina. Te guiaré por senderos que conozco como la palma de mi mano, siempre asegurando que tu única preocupación sea disfrutar del paisaje.",
-                "routes-title": "Mis Rutas Especialidad",
-                "routes-desc": "Pueblo Patrimonial de Barichara, Caminos Reales y Senderismo en la profundidad del Cañón del Chicamocha.",
-                "gallery-title": "Nuestras Rutas en Imágenes",
-                "exp-title": "Experiencia Turística",
-                "srv1-title": "Diseño de Paquetes",
-                "srv1-desc": "Creación de itinerarios a la medida, combinando aventura, cultura y descanso según el perfil de cada visitante.",
-                "srv2-title": "Información Turística",
-                "srv2-desc": "Asesoramiento completo sobre logística, cultura local y gastronomía para planificar tu estadía perfecta.",
-                "srv3-title": "Manejo de Grupos",
-                "srv3-desc": "Liderazgo efectivo garantizando dinámicas seguras y una transmisión clara del patrimonio de la región.",
-                "wafa-title": "Seguridad y Rescate",
-                "wafa-desc": "Tu integridad es lo primero. Mi formación me permite actuar de manera efectiva en entornos agrestes y de difícil acceso en Santander.",
-                "cert1-title": "Certificación WAFA",
-                "cert1-desc": "Wilderness Advanced First Aid (Primeros Auxilios Avanzados en Áreas Remotas).",
-                "cert2-title": "Rescate en la Naturaleza",
-                "cert2-desc": "Entrenamiento constante para extracción y emergencias en terrenos complejos del Chicamocha.",
-                "cert3-title": "Gestión Integral del Riesgo",
-                "cert3-desc": "Evaluación previa de cada ruta y estricto cumplimiento de protocolos de seguridad.",
-                "contact-title": "¡Vamos a explorar!",
-                "contact-desc": "¿Dudas sobre una ruta o quieres armar un paquete a tu medida? Escríbeme y empecemos a planear tu próxima aventura.",
-                "footer-text": "Todos los derechos reservados."
-            },
-            "en": {
-                "badge-text": "Mot Mot Space",
-                "hero-title": "Hi, I'm Antonio",
-                "hero-subtitle": "Professional Tour Guide | Barichara & Chicamocha Canyon",
-                "hero-desc": "Explore the majesty of Santander with the passion of a local and the highest safety standards in the wild.",
-                "btn-book": "Book your adventure",
-                "about-title": "Native of the Yellow Earth",
-                "about-p1": "Being born and raised in <strong>Barichara</strong> gave me a deep connection with its ancient paths and the immensity of the Chicamocha Canyon. For me, tourism is not just a tour; it's an immersion into our culture, history, and geography.",
-                "about-p2": "Through <strong>Mot Mot</strong>, I have designed this space to offer you a genuine experience. I will guide you along trails I know like the back of my hand, ensuring your only concern is enjoying the scenery.",
-                "routes-title": "My Specialty Routes",
-                "routes-desc": "Heritage Town of Barichara, Royal Paths (Caminos Reales), and Hiking deep into the Chicamocha Canyon.",
-                "gallery-title": "Our Routes in Pictures",
-                "exp-title": "Tourism Experience",
-                "srv1-title": "Tour Package Design",
-                "srv1-desc": "Creation of custom itineraries, combining adventure, culture, and relaxation according to each visitor's profile.",
-                "srv2-title": "Tourist Information",
-                "srv2-desc": "Comprehensive advice on logistics, local culture, and gastronomy to plan your perfect stay.",
-                "srv3-title": "Group Management",
-                "srv3-desc": "Effective leadership ensuring safe dynamics and clear transmission of the region's heritage.",
-                "wafa-title": "Safety & Rescue",
-                "wafa-desc": "Your safety comes first. My training allows me to act effectively in rugged and hard-to-reach environments in Santander.",
-                "cert1-title": "WAFA Certification",
-                "cert1-desc": "Wilderness Advanced First Aid.",
-                "cert2-title": "Wilderness Rescue",
-                "cert2-desc": "Constant training for extraction and emergencies in complex terrains like the Chicamocha Canyon.",
-                "cert3-title": "Comprehensive Risk Management",
-                "cert3-desc": "Prior assessment of each route and strict adherence to safety protocols.",
-                "contact-title": "Let's explore!",
-                "contact-desc": "Questions about a route or want to build a custom package? Write to me and let's start planning your next adventure.",
-                "footer-text": "All rights reserved."
-            }
-        };
+<div class="tr">
+  <span id="tr1">Guía local en Barichara y Chicamocha</span>
+  <span id="tr2">Seguridad y rescate WAFA</span>
+  <span id="tr3">Documentación y equipo auditor</span>
+  <span id="tr4">Para prestadores turísticos</span>
+</div>
 
-        function setLanguage(lang) {
-            // Cambiar textos
-            for (let id in translations[lang]) {
-                const element = document.getElementById(id);
-                if (element) {
-                    element.innerHTML = translations[lang][id];
-                }
-            }
+<!-- =====================================================
+     SENDERISMO
+===================================================== -->
 
-            // Cambiar estilos de los botones
-            const btns = document.querySelectorAll('.lang-btn');
-            btns.forEach(btn => {
-                if (btn.innerText.toLowerCase() === lang) {
-                    btn.classList.add('active');
-                } else {
-                    btn.classList.remove('active');
-                }
-            });
-        }
-    </script>
+<section class="sec" id="senderismo">
+<div class="w">
+
+  <h2 class="sh" id="s1-h">
+    Senderismo en Barichara y el Destino Chicamocha
+  </h2>
+
+  <p class="sd" id="s1-d">
+    Mi trabajo en campo se centra en el senderismo por caminos reales, rutas rurales y el Cañón del Chicamocha, cuidando el ritmo, el entorno y la seguridad del grupo.
+  </p>
+
+  <div class="grid-2">
+
+    <div>
+      <p id="p-about1" style="color:var(--mu);margin-bottom:14px">
+        Soy <strong>Antonio Becerra</strong>, de Barichara. Conozco los senderos y el territorio del Cañón del Chicamocha desde la práctica diaria, combinando lectura del terreno, conducción de caminantes y respuesta ante emergencias en naturaleza.
+      </p>
+
+      <p id="p-about2" style="color:var(--mu)">
+        Tanto si caminas en la región como si eres un prestador que busca ordenar su operación, el enfoque es claro: planificación, criterio técnico y respeto por el territorio.
+      </p>
+    </div>
+
+    <div class="profile-card">
+      <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/12/1785539886254.jpg" alt="Antonio Becerra">
+
+      <div class="pc-b">
+        <span>BARICHARA · SANTANDER</span>
+        <b id="pc-name">Antonio Becerra · Guía y Consultor</b>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="cards-3">
+
+    <div class="card">
+      <i class="fa-solid fa-route"></i>
+      <h3 id="c1-h">Rutas de senderismo</h3>
+      <p id="c1-p">
+        Caminatas por Caminos Reales, circuitos locales y descensos en el Cañón del Chicamocha según el nivel de los participantes.
+      </p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-kit-medical"></i>
+      <h3 id="c2-h">Seguridad y rescate WAFA</h3>
+      <p id="c2-p">
+        Formación en Wilderness Advanced First Aid, rescate en entornos agrestes y gestión integral del riesgo en rutas exigentes.
+      </p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-people-group"></i>
+      <h3 id="c3-h">Conducción y logística</h3>
+      <p id="c3-p">
+        Planeación de recorridos, control de tiempos e hidratación y acompañamiento cercano durante la jornada.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="gal">
+
+    <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/img-20241017-wa0008.jpg" alt="Senderismo en Santander">
+
+    <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/whatsapp-image-2025-11-04-at-3.12.53-pm.jpeg" alt="Camino Real empedrado">
+
+    <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/gemini_generated_image_74rrn774rrn774rr.png" alt="Ruta en la región">
+
+    <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/whatsapp-image-2025-10-31-at-11.09.04-am-1.jpeg" alt="Recorrido local">
+
+    <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/whatsapp-image-2025-10-31-at-11.09.08-am-1.jpeg" alt="Caminata guiada">
+
+    <img src="https://inmobiliariabarichara.wordpress.com/wp-content/uploads/2026/05/screenshot_20240902-143028_wikiloc.jpg" alt="Registro de ruta">
+
+  </div>
+
+</div>
+</section>
+
+<!-- =====================================================
+     NORMATIVA Y AUDITORÍA
+===================================================== -->
+
+<section class="st" id="normativa">
+<div class="w">
+
+  <h2 class="sh" id="s2-h">
+    Evaluación de norma, documentación y auditoría con equipo
+  </h2>
+
+  <p class="sd" id="s2-d">
+    Acompañamos a prestadores turísticos y empresas de aventura —junto con un equipo auditor— para evaluar la norma, crear documentación y preparar su certificación de forma ordenada.
+  </p>
+
+  <div class="pt">
+
+    <div>
+      <b id="pt1-b">Evaluación y diagnóstico</b>
+      <span id="pt1-s">
+        Revisión documental y de requisitos (como ISO 21101 y criterios GTC-ISO 19011) para detectar brechas.
+      </span>
+    </div>
+
+    <div>
+      <b id="pt2-b">Creación documental</b>
+      <span id="pt2-s">
+        Elaboración y ajuste de documentación del sistema para que presentarse a certificación sea más claro.
+      </span>
+    </div>
+
+    <div>
+      <b id="pt3-b">Equipo auditor</b>
+      <span id="pt3-s">
+        Trabajo conjunto para revisar cumplimiento, cerrar hallazgos y sacar adelante el proyecto de tu empresa.
+      </span>
+    </div>
+
+  </div>
+
+</div>
+</section>
+
+<!-- =====================================================
+     CONTACTO
+===================================================== -->
+
+<section class="cm" id="contacto">
+<div class="w">
+
+  <div>
+    <h2 class="sh" id="cnt-h" style="font-size:clamp(1.6rem,3.5vw,2.3rem)">
+      ¿Coordinamos una caminata o revisamos tu proyecto?
+    </h2>
+
+    <p id="cnt-p">
+      Escríbeme por WhatsApp o correo para rutas en Barichara y Chicamocha o para conversar con nuestro equipo sobre documentación y preparación normativa.
+    </p>
+  </div>
+
+  <div style="display:flex;gap:10px;flex-wrap:wrap">
+
+    <a href="https://wa.me/573132501446" target="_blank" rel="noopener" class="btn">
+      <i class="fa-brands fa-whatsapp"></i> WhatsApp
+    </a>
+
+    <a href="mailto:caminatas@motmotexperiencias.com" class="btn dk">
+      <i class="fa-regular fa-envelope"></i> Correo
+    </a>
+
+  </div>
+
+</div>
+</section>
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+<div class="w">
+  <span id="ft-txt">
+    © 2026 Antonio Becerra · Mot Mot Experiencias · Todos los derechos reservados.
+  </span>
+</div>
+</footer>
+
+<!-- =====================================================
+     TRADUCCIÓN ESPAÑOL / INGLÉS
+===================================================== -->
+
+<script>
+
+const TX = {
+
+  es: {
+    "n1":"Senderismo",
+    "n2":"Normativa y Auditoría",
+    "n3":"Contacto",
+
+    "h-eye":"Barichara · Destino Chicamocha · Mot Mot Experiencias",
+
+    "h-title":'Sendero en campo, <em>rigor en la norma.</em>',
+
+    "h-desc":"Guía local enfocado en senderismo por Barichara y el Cañón del Chicamocha, y consultor junto a un equipo auditor para preparar prestadores en documentación y evaluación normativa.",
+
+    "identity-sub":"Guía local · Consultor en normativa turística",
+
+    "role1-title":"Guianza y territorio",
+    "role1-desc":"Senderismo y experiencias en Santander",
+
+    "role2-title":"Normativa y auditoría",
+    "role2-desc":"Documentación y evaluación para prestadores",
+
+    "b1":'<i class="fa-solid fa-person-walking"></i> Senderismo en Chicamocha',
+    "b2":'<i class="fa-solid fa-file-circle-check"></i> Servicios para prestadores',
+
+    "photo-kicker":"SANTANDER · COLOMBIA",
+    "photo-title":"Conocer el territorio<br>desde el camino.",
+
+    "note-kicker":"DOS CAMPOS DE TRABAJO",
+    "note-title":"Territorio · Seguridad · Gestión",
+
+    "tr1":"Guía local en Barichara y Chicamocha",
+    "tr2":"Seguridad y rescate WAFA",
+    "tr3":"Documentación y equipo auditor",
+    "tr4":"Para prestadores turísticos",
+
+    "s1-h":"Senderismo en Barichara y el Destino Chicamocha",
+
+    "s1-d":"Mi trabajo en campo se centra en el senderismo por caminos reales, rutas rurales y el Cañón del Chicamocha, cuidando el ritmo, el entorno y la seguridad del grupo.",
+
+    "p-about1":"Soy <strong>Antonio Becerra</strong>, de Barichara. Conozco los senderos y el territorio del Cañón del Chicamocha desde la práctica diaria, combinando lectura del terreno, conducción de caminantes y respuesta ante emergencias en naturaleza.",
+
+    "p-about2":"Tanto si caminas en la región como si eres un prestador que busca ordenar su operación, el enfoque es claro: planificación, criterio técnico y respeto por el territorio.",
+
+    "pc-name":"Antonio Becerra · Guía y Consultor",
+
+    "c1-h":"Rutas de senderismo",
+    "c1-p":"Caminatas por Caminos Reales, circuitos locales y descensos en el Cañón del Chicamocha según el nivel de los participantes.",
+
+    "c2-h":"Seguridad y rescate WAFA",
+    "c2-p":"Formación en Wilderness Advanced First Aid, rescate en entornos agrestes y gestión integral del riesgo en rutas exigentes.",
+
+    "c3-h":"Conducción y logística",
+    "c3-p":"Planeación de recorridos, control de tiempos e hidratación y acompañamiento cercano durante la jornada.",
+
+    "s2-h":"Evaluación de norma, documentación y auditoría con equipo",
+
+    "s2-d":"Acompañamos a prestadores turísticos y empresas de aventura —junto con un equipo auditor— para evaluar la norma, crear documentación y preparar su certificación de forma ordenada.",
+
+    "pt1-b":"Evaluación y diagnóstico",
+    "pt1-s":"Revisión documental y de requisitos (como ISO 21101 y criterios GTC-ISO 19011) para detectar brechas.",
+
+    "pt2-b":"Creación documental",
+    "pt2-s":"Elaboración y ajuste de documentación del sistema para que presentarse a certificación sea más claro.",
+
+    "pt3-b":"Equipo auditor",
+    "pt3-s":"Trabajo conjunto para revisar cumplimiento, cerrar hallazgos y sacar adelante el proyecto de tu empresa.",
+
+    "cnt-h":"¿Coordinamos una caminata o revisamos tu proyecto?",
+
+    "cnt-p":"Escríbeme por WhatsApp o correo para rutas en Barichara y Chicamocha o para conversar con nuestro equipo sobre documentación y preparación normativa.",
+
+    "ft-txt":"© 2026 Antonio Becerra · Mot Mot Experiencias · Todos los derechos reservados."
+  },
+
+  en: {
+    "n1":"Hiking",
+    "n2":"Standards & Audit",
+    "n3":"Contact",
+
+    "h-eye":"Barichara · Chicamocha Destination · Mot Mot Experiencias",
+
+    "h-title":'On the trail, <em>rigorous by standard.</em>',
+
+    "h-desc":"Local guide focused on hiking across Barichara and the Chicamocha Canyon, and consultant working with an audit team to help tourism providers with documentation and standard readiness.",
+
+    "identity-sub":"Local Guide · Tourism Standards Consultant",
+
+    "role1-title":"Guiding & territory",
+    "role1-desc":"Hiking and outdoor experiences in Santander",
+
+    "role2-title":"Standards & auditing",
+    "role2-desc":"Documentation and assessment for tourism providers",
+
+    "b1":'<i class="fa-solid fa-person-walking"></i> Hiking in Chicamocha',
+    "b2":'<i class="fa-solid fa-file-circle-check"></i> Services for operators',
+
+    "photo-kicker":"SANTANDER · COLOMBIA",
+    "photo-title":"Understanding the land<br>by walking it.",
+
+    "note-kicker":"TWO AREAS OF WORK",
+    "note-title":"Territory · Safety · Management",
+
+    "tr1":"Local guide in Barichara & Chicamocha",
+    "tr2":"WAFA safety & rescue",
+    "tr3":"Documentation & audit team",
+    "tr4":"For tourism providers",
+
+    "s1-h":"Hiking in Barichara and the Chicamocha Destination",
+
+    "s1-d":"My field work centers on hiking along royal paths, rural trails, and the Chicamocha Canyon with careful pacing, terrain awareness, and group safety.",
+
+    "p-about1":"I am <strong>Antonio Becerra</strong>, from Barichara. I know the trails and terrain of the Chicamocha Canyon from hands-on practice, combining trail reading, group leadership, and wilderness emergency response.",
+
+    "p-about2":"Whether you are hiking in the region or running a tourism operation looking to get organised, the focus stays clear: planning, technical judgement, and care for the territory.",
+
+    "pc-name":"Antonio Becerra · Guide & Consultant",
+
+    "c1-h":"Hiking routes",
+    "c1-p":"Guided hikes along Royal Paths, local circuits, and Chicamocha Canyon descents tailored to participant fitness.",
+
+    "c2-h":"WAFA safety & rescue",
+    "c2-p":"Wilderness Advanced First Aid training, rugged terrain rescue, and comprehensive risk management on demanding routes.",
+
+    "c3-h":"Leadership & logistics",
+    "c3-p":"Route planning, pace and hydration management, and close support throughout the day.",
+
+    "s2-h":"Standard review, documentation & team audit",
+
+    "s2-d":"We support tourism providers and adventure companies —alongside an audit team— to evaluate standards, build documentation, and prepare for certification in a structured way.",
+
+    "pt1-b":"Assessment & gap check",
+    "pt1-s":"Document and requirement review (such as ISO 21101 and GTC-ISO 19011 guidelines) to spot gaps.",
+
+    "pt2-b":"Documentation creation",
+    "pt2-s":"Drafting and refining system documentation so presenting for certification is clearer and better organised.",
+
+    "pt3-b":"Audit team",
+    "pt3-s":"Working together to review compliance, close findings, and move your company project forward.",
+
+    "cnt-h":"Shall we plan a hike or review your project?",
+
+    "cnt-p":"Message me on WhatsApp or email for routes in Barichara and Chicamocha or to speak with our team about documentation and certification readiness.",
+
+    "ft-txt":"© 2026 Antonio Becerra · Mot Mot Experiencias · All rights reserved."
+  }
+
+};
+
+function setLang(l){
+
+  const d=TX[l];
+
+  if(!d)return;
+
+  for(const k in d){
+
+    const el=document.getElementById(k);
+
+    if(el)el.innerHTML=d[k];
+
+  }
+
+  document.documentElement.lang=l;
+
+  document.querySelectorAll('.lang button').forEach((b,i)=>{
+
+    b.classList.toggle(
+      'on',
+      (i===0 && l==='es') || (i===1 && l==='en')
+    );
+
+  });
+
+}
+
+</script>
+
 </body>
 </html>
